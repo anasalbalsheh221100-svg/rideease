@@ -1,0 +1,901 @@
+Make,Model,Year,FuelType,VehicleType,EngineHP,MSRP,rental_price
+Tesla,Model 3,2022,Electric,Sedan,291,40778,60
+Tesla,Model 3,2021,Electric,Sedan,214,33883,56.08
+BYD,Dolphin,2022,Electric,Hatchback,143,25861,45.84
+Chevrolet,Bolt,2018,Electric,Hatchback,175,29708,45.31
+BYD,Dolphin,2021,Electric,Hatchback,124,26228,45.26
+Hyundai,Ioniq 5,2015,Electric,SUV,183,50201,60
+Chevrolet,Bolt,2023,Electric,Hatchback,164,32317,59.68
+BYD,Dolphin,2016,Electric,Hatchback,104,27707,36.62
+BYD,Atto 3,2022,Electric,SUV,203,28335,51.17
+Hyundai,Ioniq 5,2012,Electric,SUV,252,41394,45.95
+Renault,ZOE,2022,Electric,Hatchback,108,27676,48.4
+Renault,ZOE,2017,Electric,Hatchback,93,22696,32.99
+Hyundai,Ioniq 5,2013,Electric,SUV,273,48465,56
+Kia,EV6,2021,Electric,SUV,311,47617,60
+BYD,Dolphin,2023,Electric,Hatchback,126,26048,48.35
+Chevrolet,Bolt,2016,Electric,Hatchback,162,32825,44.66
+Chevrolet,Bolt,2014,Electric,Hatchback,191,26073,30.97
+BYD,Dolphin,2021,Electric,Hatchback,128,25052,42.01
+Kia,EV6,2018,Electric,SUV,246,50512,60
+Nissan,Leaf,2013,Electric,Hatchback,132,28021,32.52
+Chevrolet,Bolt,2019,Electric,Hatchback,154,33650,53.03
+Kia,EV6,2019,Electric,SUV,183,50303,60
+BYD,Atto 3,2012,Electric,SUV,174,31241,34.2
+Nissan,Leaf,2017,Electric,Hatchback,160,30241,41.07
+Chevrolet,Bolt,2012,Electric,Hatchback,193,28814,30.17
+Hyundai,Ioniq 5,2021,Electric,SUV,189,50255,60
+Renault,ZOE,2021,Electric,Hatchback,110,22064,37.92
+Hyundai,Kona Electric,2014,Electric,SUV,180,33272,39.61
+BYD,Dolphin,2022,Electric,Hatchback,142,22619,39.26
+Renault,ZOE,2019,Electric,Hatchback,137,19523,30.29
+Hyundai,Ioniq 5,2018,Electric,SUV,195,46382,60
+BYD,Atto 3,2020,Electric,SUV,193,30342,47.41
+Hyundai,Kona Electric,2013,Electric,SUV,180,44543,52.81
+Hyundai,Ioniq 5,2021,Electric,SUV,239,43849,60
+Nissan,Leaf,2022,Electric,Hatchback,123,28603,49.46
+BYD,Dolphin,2015,Electric,Hatchback,104,18964,22.04
+Tesla,Model Y,2018,Electric,SUV,347,46047,60
+Chevrolet,Bolt,2020,Electric,Hatchback,177,27767,43.03
+Tesla,Model 3,2022,Electric,Sedan,264,46389,60
+Hyundai,Kona Electric,2020,Electric,SUV,168,40009,60
+BYD,Atto 3,2013,Electric,SUV,203,30990,35.2
+Tesla,Model Y,2018,Electric,SUV,254,48597,60
+BYD,Atto 3,2013,Electric,SUV,162,33052,36.55
+Nissan,Leaf,2024,Electric,Hatchback,160,26973,49.86
+BYD,Atto 3,2020,Electric,SUV,170,26273,40.46
+Hyundai,Ioniq 5,2018,Electric,SUV,240,55220,60
+Nissan,Leaf,2018,Electric,Hatchback,144,25888,38.72
+Tesla,Model Y,2020,Electric,SUV,318,51470,60
+Renault,ZOE,2016,Electric,Hatchback,117,23207,29.36
+Nissan,Leaf,2012,Electric,Hatchback,128,29916,31.53
+Kia,EV6,2013,Electric,SUV,215,50189,56.93
+BYD,Atto 3,2021,Electric,SUV,158,29375,50.52
+BYD,Dolphin,2022,Electric,Hatchback,157,25687,47.02
+BYD,Atto 3,2024,Electric,SUV,219,28762,53.95
+Tesla,Model Y,2019,Electric,SUV,318,49418,60
+Hyundai,Ioniq 5,2023,Electric,SUV,315,44977,60
+BYD,Atto 3,2016,Electric,SUV,194,32181,43.32
+Renault,ZOE,2025,Electric,Hatchback,99,19646,38.61
+Nissan,Leaf,2018,Electric,Hatchback,159,31909,47.88
+Tesla,Model 3,2022,Electric,Sedan,324,49816,60
+Tesla,Model Y,2019,Electric,SUV,304,48318,60
+Hyundai,Kona Electric,2021,Electric,SUV,185,37484,60
+BYD,Dolphin,2022,Electric,Hatchback,123,20624,34.5
+Renault,ZOE,2015,Electric,Hatchback,91,19227,25.5
+Chevrolet,Bolt,2014,Electric,Hatchback,188,27792,35.03
+BYD,Dolphin,2024,Electric,Hatchback,102,19964,36.99
+Renault,ZOE,2022,Electric,Hatchback,106,27719,49.24
+Hyundai,Ioniq 5,2014,Electric,SUV,311,38306,49.04
+Nissan,Leaf,2013,Electric,Hatchback,110,28132,28.13
+Nissan,Leaf,2019,Electric,Hatchback,157,28331,42.23
+Hyundai,Ioniq 5,2014,Electric,SUV,300,55691,60
+Tesla,Model 3,2022,Electric,Sedan,321,34621,60
+Renault,ZOE,2016,Electric,Hatchback,96,22886,30.62
+Hyundai,Kona Electric,2025,Electric,SUV,191,36437,60
+Hyundai,Ioniq 5,2012,Electric,SUV,260,50214,56.33
+Chevrolet,Bolt,2013,Electric,Hatchback,186,27403,30.62
+Tesla,Model 3,2025,Electric,Sedan,208,43921,60
+BYD,Dolphin,2023,Electric,Hatchback,126,22674,40.94
+Chevrolet,Bolt,2012,Electric,Hatchback,183,27091,26.76
+Nissan,Leaf,2023,Electric,Hatchback,133,22791,41.8
+BYD,Dolphin,2020,Electric,Hatchback,156,26678,46.67
+Nissan,Leaf,2017,Electric,Hatchback,116,24490,35.71
+Tesla,Model Y,2021,Electric,SUV,394,59350,60
+Kia,EV6,2015,Electric,SUV,210,43206,54.84
+Chevrolet,Bolt,2023,Electric,Hatchback,198,27052,48.3
+Hyundai,Ioniq 5,2020,Electric,SUV,224,41215,60
+Hyundai,Kona Electric,2016,Electric,SUV,216,34726,48.27
+Kia,EV6,2014,Electric,SUV,193,44264,54.71
+Hyundai,Ioniq 5,2013,Electric,SUV,251,38465,44.04
+Tesla,Model Y,2014,Electric,SUV,370,43067,54.02
+Kia,EV6,2021,Electric,SUV,291,46660,60
+Renault,ZOE,2019,Electric,Hatchback,127,26750,40.39
+Kia,EV6,2012,Electric,SUV,244,41993,50.25
+Nissan,Leaf,2015,Electric,Hatchback,142,26855,34.18
+Nissan,Leaf,2012,Electric,Hatchback,110,24483,25.06
+Chevrolet,Bolt,2013,Electric,Hatchback,154,34335,39.54
+Hyundai,Ioniq 5,2024,Electric,SUV,274,40180,60
+Chevrolet,Bolt,2024,Electric,Hatchback,162,35796,60
+Kia,EV6,2022,Electric,SUV,264,52135,60
+BYD,Dolphin,2013,Electric,Hatchback,150,23361,25.33
+Renault,ZOE,2024,Electric,Hatchback,132,22628,43.14
+BYD,Atto 3,2020,Electric,SUV,167,29197,47.08
+Hyundai,Ioniq 5,2018,Electric,SUV,194,47171,60
+Hyundai,Kona Electric,2017,Electric,SUV,190,37397,53.15
+Hyundai,Ioniq 5,2017,Electric,SUV,197,53087,60
+BYD,Dolphin,2025,Electric,Hatchback,140,27164,56.93
+BYD,Dolphin,2016,Electric,Hatchback,128,23354,33.11
+Hyundai,Ioniq 5,2021,Electric,SUV,200,55697,60
+BYD,Dolphin,2020,Electric,Hatchback,104,20881,34.98
+Tesla,Model 3,2014,Electric,Sedan,282,45896,56.81
+Renault,ZOE,2020,Electric,Hatchback,122,18951,32.95
+Kia,EV6,2013,Electric,SUV,249,58591,60
+Renault,ZOE,2025,Electric,Hatchback,98,26009,54.28
+Hyundai,Ioniq 5,2022,Electric,SUV,320,55493,60
+Tesla,Model 3,2015,Electric,Sedan,303,43802,56.32
+Kia,EV6,2020,Electric,SUV,195,41768,60
+Tesla,Model 3,2020,Electric,Sedan,261,41320,60
+BYD,Dolphin,2022,Electric,Hatchback,156,25993,48.53
+Nissan,Leaf,2020,Electric,Hatchback,117,31175,51.88
+BYD,Dolphin,2013,Electric,Hatchback,143,18877,20
+BYD,Dolphin,2017,Electric,Hatchback,156,25743,37.15
+BYD,Dolphin,2016,Electric,Hatchback,145,26984,36.15
+BYD,Atto 3,2015,Electric,SUV,206,30370,38.3
+Hyundai,Kona Electric,2014,Electric,SUV,218,34773,43.7
+Kia,EV6,2018,Electric,SUV,281,46433,60
+Tesla,Model Y,2019,Electric,SUV,391,60723,60
+BYD,Atto 3,2018,Electric,SUV,159,30516,47.41
+Tesla,Model 3,2022,Electric,Sedan,324,51024,60
+Nissan,Leaf,2023,Electric,Hatchback,154,27645,48.17
+Hyundai,Ioniq 5,2020,Electric,SUV,174,53094,60
+Tesla,Model 3,2018,Electric,Sedan,303,48508,60
+Renault,ZOE,2018,Electric,Hatchback,106,22423,33.29
+Kia,EV6,2024,Electric,SUV,281,55189,60
+Hyundai,Kona Electric,2025,Electric,SUV,162,43551,60
+BYD,Dolphin,2023,Electric,Hatchback,102,19064,35.25
+BYD,Atto 3,2013,Electric,SUV,198,36765,43.05
+Nissan,Leaf,2015,Electric,Hatchback,133,21716,26.7
+Chevrolet,Bolt,2014,Electric,Hatchback,150,35107,43.43
+Renault,ZOE,2012,Electric,Hatchback,90,18054,20
+Chevrolet,Bolt,2020,Electric,Hatchback,199,34015,53.6
+Nissan,Leaf,2023,Electric,Hatchback,122,20686,39.21
+Renault,ZOE,2024,Electric,Hatchback,96,25721,51.13
+Chevrolet,Bolt,2023,Electric,Hatchback,172,26401,47.68
+Tesla,Model Y,2013,Electric,SUV,346,52091,60
+Kia,EV6,2020,Electric,SUV,182,56725,60
+Chevrolet,Bolt,2022,Electric,Hatchback,152,27930,49.1
+Tesla,Model 3,2021,Electric,Sedan,269,51605,60
+Kia,EV6,2012,Electric,SUV,180,51559,58.41
+Nissan,Leaf,2024,Electric,Hatchback,133,28515,56.31
+Hyundai,Kona Electric,2013,Electric,SUV,206,35202,38.65
+Kia,EV6,2018,Electric,SUV,251,55250,60
+Chevrolet,Bolt,2020,Electric,Hatchback,172,27451,46.65
+Kia,EV6,2016,Electric,SUV,233,50716,60
+Nissan,Leaf,2021,Electric,Hatchback,132,31288,54.04
+Hyundai,Ioniq 5,2019,Electric,SUV,274,46889,60
+Tesla,Model Y,2013,Electric,SUV,396,44682,52.63
+Tesla,Model 3,2016,Electric,Sedan,285,40558,56.11
+Hyundai,Ioniq 5,2020,Electric,SUV,316,47060,60
+Chevrolet,Bolt,2015,Electric,Hatchback,198,31883,38.96
+Renault,ZOE,2012,Electric,Hatchback,105,22184,24.77
+Tesla,Model Y,2015,Electric,SUV,237,53449,60
+Kia,EV6,2021,Electric,SUV,252,52255,60
+BYD,Atto 3,2016,Electric,SUV,167,35449,49.75
+Tesla,Model Y,2018,Electric,SUV,315,54520,60
+Renault,ZOE,2019,Electric,Hatchback,131,25367,39.34
+Tesla,Model Y,2024,Electric,SUV,373,52073,60
+Nissan,Leaf,2023,Electric,Hatchback,122,23773,42.62
+Hyundai,Kona Electric,2018,Electric,SUV,162,34390,52.53
+Chevrolet,Bolt,2023,Electric,Hatchback,191,26555,48.69
+Kia,EV6,2016,Electric,SUV,243,41806,58.84
+Tesla,Model 3,2022,Electric,Sedan,334,32293,54.59
+BYD,Dolphin,2023,Electric,Hatchback,125,21722,41.38
+Nissan,Leaf,2020,Electric,Hatchback,144,21436,29.99
+Kia,EV6,2025,Electric,SUV,181,59901,60
+Hyundai,Ioniq 5,2016,Electric,SUV,286,53129,60
+BYD,Dolphin,2017,Electric,Hatchback,156,24409,33.77
+BYD,Atto 3,2014,Electric,SUV,203,32301,39.89
+BYD,Dolphin,2014,Electric,Hatchback,125,26363,33.37
+Renault,ZOE,2019,Electric,Hatchback,100,26391,42.88
+BYD,Atto 3,2013,Electric,SUV,185,31379,34.7
+Hyundai,Kona Electric,2013,Electric,SUV,210,42064,49.43
+Hyundai,Ioniq 5,2018,Electric,SUV,308,41314,60
+Nissan,Leaf,2024,Electric,Hatchback,157,20535,37.09
+Tesla,Model Y,2016,Electric,SUV,255,51804,60
+BYD,Dolphin,2018,Electric,Hatchback,100,18841,24.44
+Chevrolet,Bolt,2023,Electric,Hatchback,193,32376,59.8
+Hyundai,Ioniq 5,2021,Electric,SUV,289,54784,60
+BYD,Dolphin,2017,Electric,Hatchback,145,23395,33.35
+Renault,ZOE,2023,Electric,Hatchback,106,22826,42.56
+BYD,Atto 3,2023,Electric,SUV,176,32058,59.01
+Hyundai,Kona Electric,2020,Electric,SUV,167,43204,60
+Kia,EV6,2018,Electric,SUV,298,49691,60
+Tesla,Model 3,2017,Electric,Sedan,350,50347,60
+Hyundai,Kona Electric,2014,Electric,SUV,160,37066,46.38
+Nissan,Leaf,2012,Electric,Hatchback,141,31130,33.6
+Hyundai,Ioniq 5,2016,Electric,SUV,191,51167,60
+Hyundai,Ioniq 5,2015,Electric,SUV,195,53467,60
+BYD,Dolphin,2025,Electric,Hatchback,148,24204,50.28
+Renault,ZOE,2022,Electric,Hatchback,123,27034,44.39
+Nissan,Leaf,2025,Electric,Hatchback,141,29384,57.16
+Tesla,Model 3,2013,Electric,Sedan,266,46649,53.15
+BYD,Atto 3,2019,Electric,SUV,218,33849,55.53
+Tesla,Model Y,2025,Electric,SUV,247,47764,60
+Renault,ZOE,2022,Electric,Hatchback,122,21465,35.39
+Nissan,Leaf,2012,Electric,Hatchback,135,29328,29.8
+Chevrolet,Bolt,2025,Electric,Hatchback,193,30650,58.64
+Nissan,Leaf,2017,Electric,Hatchback,113,29524,43.59
+Nissan,Leaf,2019,Electric,Hatchback,137,29625,47
+Hyundai,Ioniq 5,2023,Electric,SUV,205,38813,60
+Renault,ZOE,2012,Electric,Hatchback,108,19092,20
+BYD,Dolphin,2021,Electric,Hatchback,140,25737,42.49
+BYD,Dolphin,2022,Electric,Hatchback,123,26009,46.5
+Renault,ZOE,2015,Electric,Hatchback,95,24219,29.25
+Hyundai,Ioniq 5,2012,Electric,SUV,313,49322,54.04
+Kia,EV6,2012,Electric,SUV,284,46830,51.32
+BYD,Atto 3,2021,Electric,SUV,168,28852,45.56
+Kia,EV6,2016,Electric,SUV,287,56774,60
+BYD,Dolphin,2020,Electric,Hatchback,127,21969,34.92
+Kia,EV6,2024,Electric,SUV,300,42127,60
+BYD,Atto 3,2016,Electric,SUV,181,34612,47.98
+Kia,EV6,2025,Electric,SUV,266,44520,60
+Kia,EV6,2013,Electric,SUV,188,50647,57.43
+Tesla,Model 3,2017,Electric,Sedan,264,50306,60
+Hyundai,Kona Electric,2013,Electric,SUV,166,37384,41.4
+Hyundai,Kona Electric,2014,Electric,SUV,193,33212,38.8
+Renault,ZOE,2020,Electric,Hatchback,134,21433,33.95
+Chevrolet,Bolt,2025,Electric,Hatchback,199,33520,60
+Renault,ZOE,2015,Electric,Hatchback,107,26970,31.2
+Kia,EV6,2016,Electric,SUV,304,58000,60
+Renault,ZOE,2022,Electric,Hatchback,100,23908,42.72
+Tesla,Model 3,2016,Electric,Sedan,326,36827,51.42
+Tesla,Model Y,2014,Electric,SUV,282,59487,60
+Tesla,Model 3,2019,Electric,Sedan,222,47840,60
+BYD,Atto 3,2018,Electric,SUV,211,31715,49.19
+Kia,EV6,2021,Electric,SUV,208,55922,60
+Nissan,Leaf,2023,Electric,Hatchback,133,22222,42.16
+Hyundai,Kona Electric,2013,Electric,SUV,186,40835,46.83
+BYD,Dolphin,2019,Electric,Hatchback,157,22330,35.65
+Renault,ZOE,2025,Electric,Hatchback,127,19030,36.89
+Tesla,Model 3,2015,Electric,Sedan,277,33310,41.26
+Nissan,Leaf,2019,Electric,Hatchback,150,23751,36.18
+Chevrolet,Bolt,2013,Electric,Hatchback,182,29845,34.98
+Chevrolet,Bolt,2021,Electric,Hatchback,172,28070,48.64
+Hyundai,Ioniq 5,2017,Electric,SUV,204,47165,60
+Nissan,Leaf,2013,Electric,Hatchback,131,30354,34.03
+Tesla,Model Y,2019,Electric,SUV,269,51790,60
+Hyundai,Ioniq 5,2018,Electric,SUV,253,55173,60
+Kia,EV6,2015,Electric,SUV,204,45095,55.71
+Renault,ZOE,2018,Electric,Hatchback,134,24833,38.63
+BYD,Dolphin,2016,Electric,Hatchback,115,27304,34.55
+Hyundai,Ioniq 5,2018,Electric,SUV,300,53654,60
+BYD,Atto 3,2012,Electric,SUV,172,27658,28.96
+Tesla,Model 3,2012,Electric,Sedan,339,35766,39.65
+Tesla,Model Y,2013,Electric,SUV,347,54403,60
+Tesla,Model 3,2019,Electric,Sedan,219,43804,60
+Hyundai,Ioniq 5,2012,Electric,SUV,212,56774,60
+Hyundai,Ioniq 5,2014,Electric,SUV,305,55005,60
+Nissan,Leaf,2015,Electric,Hatchback,122,31026,37.91
+Renault,ZOE,2020,Electric,Hatchback,136,27847,47.04
+BYD,Dolphin,2023,Electric,Hatchback,109,21184,39.99
+Tesla,Model Y,2020,Electric,SUV,273,46327,60
+BYD,Atto 3,2016,Electric,SUV,208,26937,36.24
+BYD,Dolphin,2016,Electric,Hatchback,123,18190,22.12
+BYD,Atto 3,2022,Electric,SUV,210,34497,60
+Chevrolet,Bolt,2016,Electric,Hatchback,156,34901,49.38
+Nissan,Leaf,2013,Electric,Hatchback,149,21724,21.37
+Tesla,Model 3,2014,Electric,Sedan,315,42146,50.12
+Nissan,Leaf,2012,Electric,Hatchback,157,20198,22.14
+Kia,EV6,2020,Electric,SUV,228,40792,60
+Tesla,Model 3,2024,Electric,Sedan,250,42724,60
+Tesla,Model Y,2015,Electric,SUV,350,43010,54.34
+Tesla,Model Y,2016,Electric,SUV,282,55273,60
+Tesla,Model Y,2012,Electric,SUV,229,53914,60
+Chevrolet,Bolt,2024,Electric,Hatchback,192,28536,53.69
+Tesla,Model Y,2019,Electric,SUV,315,49923,60
+Kia,EV6,2022,Electric,SUV,285,50473,60
+BYD,Dolphin,2025,Electric,Hatchback,109,22193,44.71
+Renault,ZOE,2012,Electric,Hatchback,91,25961,26.85
+Hyundai,Ioniq 5,2017,Electric,SUV,311,40069,58.17
+BYD,Atto 3,2017,Electric,SUV,161,34191,49.18
+Hyundai,Kona Electric,2025,Electric,SUV,176,35141,60
+Renault,ZOE,2024,Electric,Hatchback,140,27126,50.48
+Hyundai,Kona Electric,2018,Electric,SUV,213,41802,60
+BYD,Atto 3,2017,Electric,SUV,179,32204,47.57
+BYD,Atto 3,2022,Electric,SUV,187,35396,60
+Hyundai,Ioniq 5,2013,Electric,SUV,287,57888,60
+Chevrolet,Bolt,2023,Electric,Hatchback,175,26998,52.1
+Hyundai,Ioniq 5,2022,Electric,SUV,238,38509,60
+Renault,ZOE,2017,Electric,Hatchback,131,25193,34.95
+BYD,Atto 3,2017,Electric,SUV,194,29829,46.91
+Kia,EV6,2020,Electric,SUV,228,47001,60
+Kia,EV6,2025,Electric,SUV,246,48288,60
+Hyundai,Kona Electric,2017,Electric,SUV,182,37729,54.17
+Hyundai,Kona Electric,2014,Electric,SUV,178,41215,47.92
+Tesla,Model 3,2025,Electric,Sedan,304,36872,60
+Hyundai,Ioniq 5,2022,Electric,SUV,258,57383,60
+Hyundai,Ioniq 5,2014,Electric,SUV,317,42087,51.39
+Tesla,Model 3,2018,Electric,Sedan,257,37189,56.38
+Tesla,Model 3,2018,Electric,Sedan,195,51187,60
+BYD,Atto 3,2018,Electric,SUV,212,27328,40.36
+Toyota,Corolla Hybrid,2016,Hybrid,Sedan,122,28589,38.1
+Lexus,UX 250h,2024,Hybrid,SUV,155,46831,60
+Hyundai,Ioniq Hybrid,2025,Hybrid,Hatchback,124,22502,45.44
+Ford,Escape Hybrid,2016,Hybrid,SUV,161,38082,48.25
+Lexus,ES 300h,2023,Hybrid,Sedan,197,47784,60
+Honda,Insight,2014,Hybrid,Sedan,123,26773,31.01
+Toyota,Corolla Hybrid,2023,Hybrid,Sedan,125,27505,49.62
+Lexus,UX 250h,2016,Hybrid,SUV,193,40084,55.51
+Toyota,Corolla Hybrid,2022,Hybrid,Sedan,111,28634,53.3
+Honda,Accord Hybrid,2025,Hybrid,Sedan,180,32327,60
+Lexus,UX 250h,2013,Hybrid,SUV,169,38910,43.39
+Honda,Accord Hybrid,2014,Hybrid,Sedan,193,35549,44.07
+Toyota,Corolla Hybrid,2015,Hybrid,Sedan,146,28262,37.3
+Honda,Insight,2024,Hybrid,Sedan,150,27375,53.5
+Lexus,UX 250h,2015,Hybrid,SUV,166,38693,49.69
+Toyota,Prius,2025,Hybrid,Hatchback,109,30992,60
+Hyundai,Ioniq Hybrid,2019,Hybrid,Hatchback,111,25434,39.06
+Hyundai,Ioniq Hybrid,2019,Hybrid,Hatchback,133,25042,38.78
+Hyundai,Ioniq Hybrid,2013,Hybrid,Hatchback,107,28666,33.64
+Lexus,ES 300h,2025,Hybrid,Sedan,167,42799,60
+Ford,Escape Hybrid,2014,Hybrid,SUV,158,34785,43.62
+Hyundai,Ioniq Hybrid,2013,Hybrid,Hatchback,106,28418,32.9
+Ford,Escape Hybrid,2020,Hybrid,SUV,153,37115,60
+Honda,Insight,2019,Hybrid,Sedan,147,26310,36.35
+Toyota,Corolla Hybrid,2023,Hybrid,Sedan,143,28450,50.1
+Lexus,ES 300h,2014,Hybrid,Sedan,202,51128,60
+Honda,Insight,2012,Hybrid,Sedan,158,27397,27.5
+Honda,Accord Hybrid,2020,Hybrid,Sedan,162,39259,60
+Lexus,ES 300h,2014,Hybrid,Sedan,170,51162,60
+Toyota,Camry Hybrid,2020,Hybrid,Sedan,195,30027,47
+Toyota,Camry Hybrid,2015,Hybrid,Sedan,203,30744,40.43
+Lexus,UX 250h,2013,Hybrid,SUV,172,37675,43.26
+Kia,Niro Hybrid,2017,Hybrid,SUV,126,33375,46.03
+Kia,Niro Hybrid,2022,Hybrid,SUV,149,29689,52.22
+Honda,Accord Hybrid,2020,Hybrid,Sedan,163,36201,60
+Honda,Insight,2016,Hybrid,Sedan,142,26240,35.81
+Ford,Escape Hybrid,2023,Hybrid,SUV,179,32442,58.08
+Toyota,Camry Hybrid,2024,Hybrid,Sedan,195,38996,60
+Kia,Niro Hybrid,2019,Hybrid,SUV,150,31280,50.21
+Hyundai,Ioniq Hybrid,2025,Hybrid,Hatchback,129,24564,51.1
+Hyundai,Ioniq Hybrid,2017,Hybrid,Hatchback,136,25933,37.37
+Honda,Insight,2019,Hybrid,Sedan,149,31350,50.25
+Toyota,Corolla Hybrid,2021,Hybrid,Sedan,126,26054,43.63
+Kia,Niro Hybrid,2018,Hybrid,SUV,130,27006,40.38
+Hyundai,Ioniq Hybrid,2021,Hybrid,Hatchback,105,26589,46.33
+Hyundai,Ioniq Hybrid,2012,Hybrid,Hatchback,136,24286,26.59
+Toyota,Corolla Hybrid,2022,Hybrid,Sedan,148,29164,50.31
+Ford,Escape Hybrid,2021,Hybrid,SUV,158,33423,56.81
+Lexus,UX 250h,2013,Hybrid,SUV,164,39119,45.78
+Ford,Escape Hybrid,2024,Hybrid,SUV,187,34227,60
+Honda,Insight,2021,Hybrid,Sedan,151,31671,50.87
+Lexus,UX 250h,2015,Hybrid,SUV,165,42880,57.6
+Lexus,UX 250h,2025,Hybrid,SUV,176,40396,60
+Honda,Insight,2012,Hybrid,Sedan,142,27800,28.71
+Ford,Escape Hybrid,2020,Hybrid,SUV,168,36883,60
+Lexus,ES 300h,2023,Hybrid,Sedan,176,44544,60
+Lexus,UX 250h,2018,Hybrid,SUV,172,42954,60
+Lexus,ES 300h,2015,Hybrid,Sedan,180,51040,60
+Hyundai,Ioniq Hybrid,2023,Hybrid,Hatchback,138,28848,51.57
+Ford,Escape Hybrid,2022,Hybrid,SUV,161,40389,60
+Honda,Accord Hybrid,2018,Hybrid,Sedan,195,33642,50.58
+Honda,Accord Hybrid,2016,Hybrid,Sedan,175,33836,46.47
+Hyundai,Ioniq Hybrid,2017,Hybrid,Hatchback,111,23532,31.88
+Toyota,Camry Hybrid,2024,Hybrid,Sedan,184,32012,60
+Toyota,Prius,2016,Hybrid,Hatchback,130,30178,42.63
+Toyota,Camry Hybrid,2013,Hybrid,Sedan,192,39292,43.82
+Toyota,Corolla Hybrid,2017,Hybrid,Sedan,128,29992,41.02
+Ford,Escape Hybrid,2014,Hybrid,SUV,151,36651,48.93
+Lexus,ES 300h,2025,Hybrid,Sedan,174,51790,60
+Ford,Escape Hybrid,2013,Hybrid,SUV,180,40698,47.39
+Kia,Niro Hybrid,2024,Hybrid,SUV,129,31308,58.24
+Lexus,UX 250h,2023,Hybrid,SUV,179,37940,60
+Honda,Insight,2019,Hybrid,Sedan,129,28505,45.54
+Lexus,UX 250h,2021,Hybrid,SUV,150,46913,60
+Toyota,Corolla Hybrid,2013,Hybrid,Sedan,138,28367,32.97
+Hyundai,Ioniq Hybrid,2016,Hybrid,Hatchback,112,25228,34.15
+Toyota,Camry Hybrid,2012,Hybrid,Sedan,172,38067,39.6
+Hyundai,Ioniq Hybrid,2023,Hybrid,Hatchback,127,27825,50.32
+Ford,Escape Hybrid,2017,Hybrid,SUV,170,35537,53.05
+Lexus,UX 250h,2023,Hybrid,SUV,158,41404,60
+Toyota,Camry Hybrid,2014,Hybrid,Sedan,184,40549,51.64
+Hyundai,Ioniq Hybrid,2014,Hybrid,Hatchback,112,25737,28.6
+Honda,Insight,2012,Hybrid,Sedan,129,25003,24.18
+Lexus,ES 300h,2022,Hybrid,Sedan,165,41383,60
+Lexus,UX 250h,2023,Hybrid,SUV,167,37848,60
+Toyota,Prius,2024,Hybrid,Hatchback,120,30408,58.2
+Kia,Niro Hybrid,2023,Hybrid,SUV,121,26742,49.23
+Honda,Insight,2022,Hybrid,Sedan,144,26802,47.64
+Toyota,Camry Hybrid,2019,Hybrid,Sedan,182,39003,60
+Hyundai,Ioniq Hybrid,2017,Hybrid,Hatchback,116,23534,31.76
+Honda,Accord Hybrid,2022,Hybrid,Sedan,209,32308,58.31
+Hyundai,Ioniq Hybrid,2014,Hybrid,Hatchback,106,23227,28.27
+Toyota,Prius,2017,Hybrid,Hatchback,144,31914,45.72
+Ford,Escape Hybrid,2021,Hybrid,SUV,159,36936,60
+Toyota,Corolla Hybrid,2024,Hybrid,Sedan,149,29854,53.84
+Kia,Niro Hybrid,2014,Hybrid,SUV,145,27766,32.26
+Ford,Escape Hybrid,2016,Hybrid,SUV,162,40082,53.44
+Lexus,UX 250h,2019,Hybrid,SUV,169,45114,60
+Kia,Niro Hybrid,2012,Hybrid,SUV,141,26395,25.28
+Hyundai,Ioniq Hybrid,2018,Hybrid,Hatchback,125,23821,33.34
+Toyota,Camry Hybrid,2022,Hybrid,Sedan,156,39920,60
+Toyota,Corolla Hybrid,2017,Hybrid,Sedan,140,25624,36.37
+Toyota,Corolla Hybrid,2016,Hybrid,Sedan,128,27385,35.18
+Lexus,ES 300h,2012,Hybrid,Sedan,178,41011,42.77
+Honda,Insight,2024,Hybrid,Sedan,151,29524,57.8
+Lexus,ES 300h,2024,Hybrid,Sedan,164,46169,60
+Lexus,ES 300h,2025,Hybrid,Sedan,184,41654,60
+Kia,Niro Hybrid,2020,Hybrid,SUV,139,27564,43.47
+Toyota,Prius,2014,Hybrid,Hatchback,154,23892,25.63
+Toyota,Corolla Hybrid,2017,Hybrid,Sedan,131,25057,34.73
+Honda,Accord Hybrid,2024,Hybrid,Sedan,169,34524,60
+Toyota,Camry Hybrid,2012,Hybrid,Sedan,182,34288,37.08
+Ford,Escape Hybrid,2020,Hybrid,SUV,171,34259,55.96
+Toyota,Prius,2025,Hybrid,Hatchback,144,23898,45.73
+Toyota,Prius,2013,Hybrid,Hatchback,130,28576,29.98
+Toyota,Corolla Hybrid,2023,Hybrid,Sedan,149,28526,54.76
+Honda,Accord Hybrid,2019,Hybrid,Sedan,167,41964,60
+Toyota,Camry Hybrid,2017,Hybrid,Sedan,153,33887,47.44
+Toyota,Prius,2020,Hybrid,Hatchback,156,30256,48.61
+Lexus,ES 300h,2025,Hybrid,Sedan,176,46485,60
+Lexus,ES 300h,2017,Hybrid,Sedan,200,47432,60
+Honda,Accord Hybrid,2016,Hybrid,Sedan,171,33125,47.09
+Lexus,UX 250h,2024,Hybrid,SUV,151,42483,60
+Honda,Accord Hybrid,2017,Hybrid,Sedan,182,35747,51.24
+Hyundai,Ioniq Hybrid,2024,Hybrid,Hatchback,132,28530,54.69
+Lexus,UX 250h,2016,Hybrid,SUV,163,40961,58.48
+Hyundai,Ioniq Hybrid,2018,Hybrid,Hatchback,111,26611,38.16
+Hyundai,Ioniq Hybrid,2016,Hybrid,Hatchback,139,24420,32
+Honda,Insight,2013,Hybrid,Sedan,132,26162,30.19
+Ford,Escape Hybrid,2017,Hybrid,SUV,194,34360,48.36
+Lexus,UX 250h,2022,Hybrid,SUV,177,38831,60
+Ford,Escape Hybrid,2024,Hybrid,SUV,159,38571,60
+Ford,Escape Hybrid,2012,Hybrid,SUV,183,42401,45.97
+Toyota,Corolla Hybrid,2024,Hybrid,Sedan,147,27474,52.93
+Honda,Accord Hybrid,2012,Hybrid,Sedan,207,38485,42.3
+Toyota,Prius,2012,Hybrid,Hatchback,123,29691,27.77
+Toyota,Camry Hybrid,2018,Hybrid,Sedan,162,35589,53.52
+Honda,Insight,2023,Hybrid,Sedan,158,27315,50.52
+Ford,Escape Hybrid,2017,Hybrid,SUV,193,38216,55.14
+Honda,Accord Hybrid,2014,Hybrid,Sedan,182,39524,45.37
+Toyota,Camry Hybrid,2019,Hybrid,Sedan,164,41585,60
+Lexus,UX 250h,2023,Hybrid,SUV,193,38063,60
+Ford,Escape Hybrid,2024,Hybrid,SUV,179,36119,60
+Hyundai,Ioniq Hybrid,2023,Hybrid,Hatchback,120,25372,46.52
+Honda,Accord Hybrid,2025,Hybrid,Sedan,197,37679,60
+Ford,Escape Hybrid,2017,Hybrid,SUV,156,36594,50.65
+Lexus,ES 300h,2023,Hybrid,Sedan,171,50215,60
+Lexus,UX 250h,2016,Hybrid,SUV,187,45618,60
+Ford,Escape Hybrid,2019,Hybrid,SUV,175,37100,60
+Honda,Insight,2014,Hybrid,Sedan,145,29678,35.34
+Lexus,UX 250h,2020,Hybrid,SUV,156,36441,60
+Ford,Escape Hybrid,2019,Hybrid,SUV,197,34357,53.76
+Honda,Insight,2014,Hybrid,Sedan,140,27409,30.72
+Honda,Insight,2025,Hybrid,Sedan,128,27835,56.29
+Kia,Niro Hybrid,2025,Hybrid,SUV,130,26645,54.28
+Ford,Escape Hybrid,2024,Hybrid,SUV,195,38977,60
+Toyota,Corolla Hybrid,2018,Hybrid,Sedan,124,24215,34.67
+Hyundai,Ioniq Hybrid,2025,Hybrid,Hatchback,119,28711,57.91
+Toyota,Camry Hybrid,2021,Hybrid,Sedan,183,33621,57.41
+Hyundai,Ioniq Hybrid,2012,Hybrid,Hatchback,112,28552,27.7
+Ford,Escape Hybrid,2013,Hybrid,SUV,164,32658,39.87
+Ford,Escape Hybrid,2014,Hybrid,SUV,186,37884,45.6
+Lexus,ES 300h,2019,Hybrid,Sedan,196,45369,60
+Ford,Escape Hybrid,2012,Hybrid,SUV,158,42657,48.13
+Lexus,UX 250h,2014,Hybrid,SUV,176,39146,46.37
+Toyota,Corolla Hybrid,2013,Hybrid,Sedan,137,29204,34.02
+Honda,Insight,2023,Hybrid,Sedan,125,31832,59.65
+Hyundai,Ioniq Hybrid,2025,Hybrid,Hatchback,125,22888,46.32
+Hyundai,Ioniq Hybrid,2019,Hybrid,Hatchback,115,25805,40.36
+Toyota,Camry Hybrid,2025,Hybrid,Sedan,176,38458,60
+Kia,Niro Hybrid,2018,Hybrid,SUV,155,29091,40.54
+Toyota,Corolla Hybrid,2017,Hybrid,Sedan,114,24538,32.47
+Honda,Insight,2022,Hybrid,Sedan,149,28122,48.97
+Lexus,ES 300h,2020,Hybrid,Sedan,164,41386,60
+Lexus,ES 300h,2014,Hybrid,Sedan,174,51734,60
+Hyundai,Ioniq Hybrid,2019,Hybrid,Hatchback,127,28554,42.31
+Toyota,Prius,2015,Hybrid,Hatchback,136,23442,28.51
+Ford,Escape Hybrid,2012,Hybrid,SUV,157,34146,37.5
+Hyundai,Ioniq Hybrid,2024,Hybrid,Hatchback,110,25761,49.56
+Lexus,UX 250h,2014,Hybrid,SUV,175,44807,58.99
+Honda,Accord Hybrid,2024,Hybrid,Sedan,191,41438,60
+Toyota,Corolla Hybrid,2013,Hybrid,Sedan,129,25355,29.15
+Honda,Accord Hybrid,2025,Hybrid,Sedan,203,35161,60
+Toyota,Corolla Hybrid,2019,Hybrid,Sedan,127,25097,40.86
+Toyota,Corolla Hybrid,2021,Hybrid,Sedan,117,28037,48.98
+Lexus,ES 300h,2015,Hybrid,Sedan,199,48941,60
+Lexus,UX 250h,2025,Hybrid,SUV,188,38067,60
+Honda,Insight,2018,Hybrid,Sedan,141,28637,42.32
+Ford,Escape Hybrid,2018,Hybrid,SUV,164,42943,60
+Honda,Insight,2018,Hybrid,Sedan,157,27952,41.91
+Lexus,UX 250h,2020,Hybrid,SUV,162,38507,60
+Honda,Accord Hybrid,2012,Hybrid,Sedan,190,41796,48.07
+Kia,Niro Hybrid,2024,Hybrid,SUV,131,29804,56.93
+Lexus,ES 300h,2023,Hybrid,Sedan,196,48130,60
+Ford,Escape Hybrid,2017,Hybrid,SUV,173,39017,59.56
+Lexus,UX 250h,2020,Hybrid,SUV,165,39824,60
+Lexus,UX 250h,2021,Hybrid,SUV,197,46567,60
+Honda,Insight,2017,Hybrid,Sedan,145,30685,43.5
+Toyota,Prius,2022,Hybrid,Hatchback,132,27137,46.05
+Honda,Insight,2022,Hybrid,Sedan,134,25918,47.66
+Hyundai,Ioniq Hybrid,2020,Hybrid,Hatchback,104,27231,44.01
+Lexus,UX 250h,2015,Hybrid,SUV,178,37218,45.92
+Lexus,ES 300h,2014,Hybrid,Sedan,174,43174,54.13
+Hyundai,Ioniq Hybrid,2019,Hybrid,Hatchback,107,28180,44.31
+Toyota,Corolla Hybrid,2021,Hybrid,Sedan,144,25051,43.81
+Lexus,UX 250h,2018,Hybrid,SUV,190,37621,56.91
+Toyota,Camry Hybrid,2016,Hybrid,Sedan,173,31527,41.5
+Lexus,ES 300h,2021,Hybrid,Sedan,167,41769,60
+Toyota,Camry Hybrid,2022,Hybrid,Sedan,185,38976,60
+Toyota,Camry Hybrid,2018,Hybrid,Sedan,176,39847,59.22
+Hyundai,Ioniq Hybrid,2017,Hybrid,Hatchback,107,23234,31.8
+Hyundai,Ioniq Hybrid,2017,Hybrid,Hatchback,129,23686,32.74
+Toyota,Corolla Hybrid,2016,Hybrid,Sedan,117,25637,33.93
+Toyota,Prius,2018,Hybrid,Hatchback,144,25726,34.85
+Ford,Escape Hybrid,2015,Hybrid,SUV,177,40395,51.48
+Hyundai,Ioniq Hybrid,2018,Hybrid,Hatchback,125,26501,36.17
+Honda,Accord Hybrid,2025,Hybrid,Sedan,184,37749,60
+Lexus,ES 300h,2024,Hybrid,Sedan,185,49706,60
+Lexus,UX 250h,2013,Hybrid,SUV,186,36173,38.3
+Kia,Niro Hybrid,2018,Hybrid,SUV,140,29259,43.89
+Lexus,UX 250h,2019,Hybrid,SUV,182,45203,60
+Lexus,UX 250h,2015,Hybrid,SUV,160,44723,56.08
+Lexus,UX 250h,2025,Hybrid,SUV,184,45602,60
+Toyota,Corolla Hybrid,2016,Hybrid,Sedan,115,26410,34.8
+Lexus,ES 300h,2020,Hybrid,Sedan,192,51327,60
+Ford,Escape Hybrid,2019,Hybrid,SUV,181,35259,56.02
+Toyota,Camry Hybrid,2014,Hybrid,Sedan,195,30695,35.86
+Lexus,UX 250h,2017,Hybrid,SUV,153,45176,60
+Honda,Accord Hybrid,2014,Hybrid,Sedan,197,32930,40.94
+Ford,Escape Hybrid,2015,Hybrid,SUV,196,42047,55.08
+Toyota,Camry Hybrid,2021,Hybrid,Sedan,210,39774,60
+Ford,Escape Hybrid,2015,Hybrid,SUV,167,42610,55.9
+Toyota,Prius,2018,Hybrid,Hatchback,160,26893,39.73
+Lexus,UX 250h,2022,Hybrid,SUV,181,44491,60
+Lexus,UX 250h,2023,Hybrid,SUV,192,38344,60
+Honda,Insight,2019,Hybrid,Sedan,134,31959,50.53
+Toyota,Camry Hybrid,2014,Hybrid,Sedan,204,36227,44.97
+Lexus,UX 250h,2013,Hybrid,SUV,157,40347,44.41
+Toyota,Corolla Hybrid,2017,Hybrid,Sedan,119,25133,33.52
+Honda,Insight,2017,Hybrid,Sedan,137,28356,37.79
+Honda,Insight,2020,Hybrid,Sedan,150,29833,49.28
+Toyota,Corolla Hybrid,2017,Hybrid,Sedan,136,26420,37.32
+Toyota,Prius,2015,Hybrid,Hatchback,160,29569,37.31
+Ford,Escape Hybrid,2013,Hybrid,SUV,171,37151,40.62
+Toyota,Corolla Hybrid,2014,Hybrid,Sedan,126,26783,32.25
+Toyota,Corolla Hybrid,2023,Hybrid,Sedan,118,29446,53.98
+Honda,Accord Hybrid,2015,Hybrid,Sedan,190,34015,43.56
+Toyota,Camry Hybrid,2013,Hybrid,Sedan,151,41326,48.9
+Ford,Escape Hybrid,2015,Hybrid,SUV,170,41314,54.33
+Toyota,Camry Hybrid,2012,Hybrid,Sedan,155,31943,33.84
+Kia,Niro Hybrid,2022,Hybrid,SUV,126,27687,49.48
+Honda,Accord Hybrid,2023,Hybrid,Sedan,172,40333,60
+Honda,Insight,2012,Hybrid,Sedan,155,31072,30.88
+Toyota,Prius,2020,Hybrid,Hatchback,135,29840,48.7
+Toyota,Corolla Hybrid,2022,Hybrid,Sedan,116,29632,50.08
+Ford,Escape Hybrid,2018,Hybrid,SUV,152,41644,60
+Ford,Escape Hybrid,2022,Hybrid,SUV,152,41026,60
+Kia,Niro Hybrid,2013,Hybrid,SUV,160,27906,31
+Honda,Accord Hybrid,2019,Hybrid,Sedan,185,37409,58.68
+Lexus,ES 300h,2023,Hybrid,Sedan,209,51045,60
+Lexus,UX 250h,2022,Hybrid,SUV,164,43458,60
+Lexus,UX 250h,2014,Hybrid,SUV,167,44748,52.92
+Toyota,Prius,2022,Hybrid,Hatchback,150,31261,59.28
+Hyundai,Ioniq Hybrid,2016,Hybrid,Hatchback,114,26468,37.74
+Toyota,Prius,2025,Hybrid,Hatchback,117,23844,48.02
+Honda,Accord Hybrid,2024,Hybrid,Sedan,164,34124,60
+Honda,Accord Hybrid,2017,Hybrid,Sedan,191,41780,60
+Lexus,UX 250h,2016,Hybrid,SUV,162,44472,58.91
+Toyota,Camry Hybrid,2020,Hybrid,Sedan,167,37902,60
+Ford,Escape Hybrid,2012,Hybrid,SUV,173,34421,35.26
+Hyundai,Ioniq Hybrid,2019,Hybrid,Hatchback,124,25469,38.41
+Kia,Niro Hybrid,2016,Hybrid,SUV,153,32921,44.84
+Lexus,ES 300h,2017,Hybrid,Sedan,181,51397,60
+Hyundai,Ioniq Hybrid,2022,Hybrid,Hatchback,122,23803,40.05
+Toyota,Camry Hybrid,2022,Hybrid,Sedan,194,40629,60
+Honda,Insight,2019,Hybrid,Sedan,136,30455,51.11
+Lexus,UX 250h,2015,Hybrid,SUV,170,36299,45.13
+Kia,Niro Hybrid,2021,Hybrid,SUV,124,31085,49.62
+Ford,Escape Hybrid,2019,Hybrid,SUV,155,37237,57.99
+Toyota,Prius,2020,Hybrid,Hatchback,122,24814,39.94
+Lexus,ES 300h,2023,Hybrid,Sedan,162,44845,60
+Toyota,Corolla Hybrid,2013,Hybrid,Sedan,120,29835,33.58
+Honda,Accord Hybrid,2024,Hybrid,Sedan,202,34654,60
+Toyota,Camry Hybrid,2014,Hybrid,Sedan,158,31080,35.15
+Hyundai,Ioniq Hybrid,2012,Hybrid,Hatchback,102,28929,31.78
+Toyota,Prius,2013,Hybrid,Hatchback,134,30446,33.38
+Toyota,Prius,2022,Hybrid,Hatchback,107,28678,50.86
+Hyundai,Ioniq Hybrid,2020,Hybrid,Hatchback,118,25655,39.45
+Kia,Niro Hybrid,2018,Hybrid,SUV,148,28768,40.6
+Toyota,Prius,2014,Hybrid,Hatchback,128,30169,36.19
+Kia,Niro Hybrid,2014,Hybrid,SUV,150,27971,33.84
+Honda,Accord Hybrid,2016,Hybrid,Sedan,208,38547,51.52
+Lexus,ES 300h,2013,Hybrid,Sedan,204,49416,57.71
+Lexus,UX 250h,2015,Hybrid,SUV,173,43578,56.08
+Toyota,Corolla Hybrid,2016,Hybrid,Sedan,150,27413,38.07
+Hyundai,Ioniq Hybrid,2019,Hybrid,Hatchback,111,26353,44.22
+Toyota,Corolla Hybrid,2020,Hybrid,Sedan,147,24810,38.41
+Honda,Accord Hybrid,2021,Hybrid,Sedan,188,38509,60
+Lexus,UX 250h,2018,Hybrid,SUV,152,40499,59.36
+Ford,Escape Hybrid,2015,Hybrid,SUV,166,36851,51.81
+Mercedes-Benz,C-Class,2015,Gasoline,Sedan,383,65744,60
+Toyota,Yaris,2022,Gasoline,Hatchback,109,18780,35.54
+Toyota,Corolla,2020,Gasoline,Sedan,144,27280,42.36
+Nissan,Altima,2019,Gasoline,Sedan,172,30020,49.03
+Toyota,Corolla,2013,Gasoline,Sedan,125,23157,21.19
+Honda,Civic,2024,Gasoline,Sedan,147,26922,53.65
+Nissan,Altima,2025,Gasoline,Sedan,161,28506,57.46
+Kia,Rio,2015,Gasoline,Hatchback,94,14666,20
+BMW,3 Series,2018,Gasoline,Sedan,268,59693,60
+BMW,3 Series,2012,Gasoline,Sedan,231,55110,60
+Toyota,Corolla,2025,Gasoline,Sedan,158,19673,39.29
+Toyota,Camry,2016,Gasoline,Sedan,209,34982,46.86
+Hyundai,Elantra,2022,Gasoline,Sedan,119,19845,35.63
+Nissan,Altima,2019,Gasoline,Sedan,132,31561,50.8
+Kia,Rio,2025,Gasoline,Hatchback,115,15567,31.54
+Hyundai,Elantra,2015,Gasoline,Sedan,151,20103,23.45
+Mercedes-Benz,C-Class,2025,Gasoline,Sedan,182,69757,60
+Hyundai,Elantra,2020,Gasoline,Sedan,154,24880,41.45
+Hyundai,Elantra,2014,Gasoline,Sedan,133,22228,24.07
+Hyundai,Accent,2016,Gasoline,Sedan,119,17079,23.67
+Kia,Sportage,2025,Gasoline,SUV,232,34780,60
+Nissan,Altima,2015,Gasoline,Sedan,123,27208,34.71
+Toyota,Corolla,2019,Gasoline,Sedan,110,23055,35.74
+Kia,Rio,2017,Gasoline,Hatchback,111,19244,24.7
+Kia,Rio,2016,Gasoline,Hatchback,106,14890,20
+Honda,Civic,2023,Gasoline,Sedan,199,26355,45.69
+Toyota,Corolla,2022,Gasoline,Sedan,160,23540,41.07
+Nissan,Altima,2016,Gasoline,Sedan,129,25770,34.37
+Ford,Explorer,2015,Gasoline,SUV,338,37299,48.93
+Ford,Explorer,2020,Gasoline,SUV,361,36434,60
+Toyota,Corolla,2014,Gasoline,Sedan,131,24066,28.83
+BMW,3 Series,2018,Gasoline,Sedan,272,43651,60
+Honda,CR-V,2024,Gasoline,SUV,140,29143,55.82
+Honda,CR-V,2024,Gasoline,SUV,157,36143,60
+Ford,Explorer,2014,Gasoline,SUV,362,49200,60
+Toyota,Camry,2020,Gasoline,Sedan,294,39345,60
+Honda,Civic,2016,Gasoline,Sedan,194,26727,37.56
+Mercedes-Benz,C-Class,2015,Gasoline,Sedan,356,46149,60
+Kia,Sportage,2021,Gasoline,SUV,169,23239,36.29
+Honda,Civic,2021,Gasoline,Sedan,140,28325,48.55
+Honda,Civic,2023,Gasoline,Sedan,137,29541,56.27
+Ford,Explorer,2018,Gasoline,SUV,324,48068,60
+Toyota,Camry,2012,Gasoline,Sedan,280,29130,28.01
+Toyota,Camry,2017,Gasoline,Sedan,162,28473,38.47
+Honda,Civic,2024,Gasoline,Sedan,155,23416,45.93
+Honda,Civic,2012,Gasoline,Sedan,144,32100,32.22
+Honda,Civic,2012,Gasoline,Sedan,190,30156,30.89
+Toyota,Camry,2024,Gasoline,Sedan,185,39590,60
+Ford,Focus,2013,Gasoline,Hatchback,105,24648,28.53
+Nissan,Altima,2020,Gasoline,Sedan,158,28172,47.43
+Honda,Civic,2014,Gasoline,Sedan,173,29877,33.99
+BMW,3 Series,2022,Gasoline,Sedan,224,61527,60
+Mercedes-Benz,C-Class,2019,Gasoline,Sedan,311,52805,60
+Toyota,Corolla,2022,Gasoline,Sedan,101,21690,39.37
+Kia,Rio,2015,Gasoline,Hatchback,112,17247,20
+Honda,Civic,2022,Gasoline,Sedan,127,23583,44.13
+BMW,3 Series,2017,Gasoline,Sedan,228,61590,60
+Honda,CR-V,2020,Gasoline,SUV,168,41047,60
+Toyota,Corolla,2021,Gasoline,Sedan,139,27874,46.89
+Kia,Sportage,2013,Gasoline,SUV,204,31765,34.5
+Hyundai,Elantra,2012,Gasoline,Sedan,135,21802,21.48
+Toyota,Corolla,2015,Gasoline,Sedan,131,21350,24.91
+Mercedes-Benz,C-Class,2019,Gasoline,Sedan,256,66069,60
+Ford,Focus,2025,Gasoline,Hatchback,120,22857,44.83
+Hyundai,Elantra,2024,Gasoline,Sedan,152,21914,41.71
+Hyundai,Accent,2014,Gasoline,Sedan,95,18813,21.54
+Honda,Civic,2016,Gasoline,Sedan,156,22677,28.86
+BMW,3 Series,2017,Gasoline,Sedan,310,54003,60
+Kia,Rio,2012,Gasoline,Hatchback,111,18301,20
+Hyundai,Elantra,2021,Gasoline,Sedan,156,18869,31.94
+Kia,Sportage,2015,Gasoline,SUV,167,28935,36.76
+Mercedes-Benz,C-Class,2023,Gasoline,Sedan,181,54446,60
+Toyota,Camry,2020,Gasoline,Sedan,171,26305,43.02
+Mercedes-Benz,C-Class,2016,Gasoline,Sedan,385,55532,60
+Toyota,Corolla,2022,Gasoline,Sedan,150,27424,49.06
+Nissan,Altima,2020,Gasoline,Sedan,140,31639,52.37
+Mercedes-Benz,C-Class,2023,Gasoline,Sedan,300,60809,60
+Nissan,Altima,2025,Gasoline,Sedan,179,24423,47.85
+Nissan,Altima,2019,Gasoline,Sedan,163,25467,37.26
+Toyota,Corolla,2025,Gasoline,Sedan,111,18162,34.66
+Toyota,Corolla,2023,Gasoline,Sedan,131,21239,37.23
+Toyota,Camry,2025,Gasoline,Sedan,193,32648,60
+Mercedes-Benz,C-Class,2025,Gasoline,Sedan,417,51645,60
+Toyota,Yaris,2013,Gasoline,Hatchback,92,18389,20
+Mercedes-Benz,C-Class,2019,Gasoline,Sedan,417,69279,60
+Ford,Explorer,2019,Gasoline,SUV,345,53191,60
+Toyota,Corolla,2015,Gasoline,Sedan,125,26555,33.49
+Hyundai,Elantra,2019,Gasoline,Sedan,165,25813,39.19
+BMW,3 Series,2016,Gasoline,Sedan,228,42714,58.93
+Honda,Civic,2014,Gasoline,Sedan,177,29161,36.17
+Honda,Civic,2021,Gasoline,Sedan,150,24161,42.31
+Kia,Rio,2016,Gasoline,Hatchback,99,19017,23.02
+BMW,3 Series,2017,Gasoline,Sedan,204,61611,60
+Hyundai,Accent,2014,Gasoline,Sedan,91,20301,21.12
+Mercedes-Benz,C-Class,2012,Gasoline,Sedan,316,57365,60
+Nissan,Altima,2015,Gasoline,Sedan,174,31471,40.14
+Hyundai,Elantra,2023,Gasoline,Sedan,165,25496,44.42
+Toyota,Camry,2021,Gasoline,Sedan,212,35990,59.57
+Kia,Sportage,2016,Gasoline,SUV,188,25117,33.64
+Ford,Focus,2019,Gasoline,Hatchback,163,18601,29.55
+Hyundai,Elantra,2012,Gasoline,Sedan,114,25422,25.52
+Hyundai,Accent,2012,Gasoline,Sedan,119,14757,20
+Hyundai,Elantra,2015,Gasoline,Sedan,160,18262,20.71
+Hyundai,Accent,2014,Gasoline,Sedan,118,16650,20
+Nissan,Altima,2016,Gasoline,Sedan,147,27279,36.84
+Honda,CR-V,2012,Gasoline,SUV,148,31627,33.62
+Honda,CR-V,2025,Gasoline,SUV,158,41071,60
+Ford,Focus,2019,Gasoline,Hatchback,175,19831,30.82
+Toyota,Yaris,2022,Gasoline,Hatchback,100,21755,38.59
+Toyota,Camry,2018,Gasoline,Sedan,168,36737,56.42
+Mercedes-Benz,C-Class,2016,Gasoline,Sedan,196,68231,60
+Ford,Explorer,2025,Gasoline,SUV,289,51402,60
+Hyundai,Accent,2021,Gasoline,Sedan,94,14239,23.04
+Mercedes-Benz,C-Class,2023,Gasoline,Sedan,373,60060,60
+Hyundai,Elantra,2013,Gasoline,Sedan,155,20207,21.65
+Ford,Focus,2012,Gasoline,Hatchback,153,21034,20.76
+Nissan,Altima,2017,Gasoline,Sedan,188,28251,39.84
+Toyota,Camry,2015,Gasoline,Sedan,280,38513,51.08
+Mercedes-Benz,C-Class,2016,Gasoline,Sedan,358,57563,60
+Kia,Sportage,2015,Gasoline,SUV,171,29535,37.64
+Mercedes-Benz,C-Class,2016,Gasoline,Sedan,326,59145,60
+Kia,Sportage,2023,Gasoline,SUV,237,26337,52.22
+Toyota,Yaris,2022,Gasoline,Hatchback,90,22741,38.99
+Toyota,Camry,2013,Gasoline,Sedan,289,33370,39.18
+Hyundai,Accent,2023,Gasoline,Sedan,99,18089,33.06
+Toyota,Camry,2025,Gasoline,Sedan,291,27612,55.82
+Kia,Rio,2022,Gasoline,Hatchback,98,14411,23.61
+Toyota,Camry,2023,Gasoline,Sedan,151,26945,50.05
+Hyundai,Elantra,2015,Gasoline,Sedan,114,23304,27.36
+Kia,Rio,2025,Gasoline,Hatchback,98,20263,41.43
+Hyundai,Accent,2016,Gasoline,Sedan,93,18114,23.86
+Kia,Sportage,2018,Gasoline,SUV,182,25031,35.33
+Mercedes-Benz,C-Class,2025,Gasoline,Sedan,364,56384,60
+Hyundai,Accent,2018,Gasoline,Sedan,113,20457,31.39
+Ford,Explorer,2013,Gasoline,SUV,317,54593,60
+Hyundai,Elantra,2016,Gasoline,Sedan,129,20841,25.21
+Mercedes-Benz,C-Class,2017,Gasoline,Sedan,254,49751,60
+Ford,Explorer,2015,Gasoline,SUV,296,50106,60
+Honda,CR-V,2012,Gasoline,SUV,139,37499,43.73
+Honda,CR-V,2021,Gasoline,SUV,166,30222,50.09
+Ford,Explorer,2022,Gasoline,SUV,280,53526,60
+Ford,Focus,2016,Gasoline,Hatchback,176,20315,26.88
+Kia,Sportage,2016,Gasoline,SUV,222,23788,29.63
+Honda,Civic,2015,Gasoline,Sedan,173,25631,29.1
+BMW,3 Series,2015,Gasoline,Sedan,254,56420,60
+Hyundai,Accent,2016,Gasoline,Sedan,111,17737,22.03
+Toyota,Yaris,2017,Gasoline,Hatchback,81,19700,28.37
+Hyundai,Elantra,2019,Gasoline,Sedan,117,25279,39.71
+Hyundai,Elantra,2012,Gasoline,Sedan,153,21433,22.13
+Honda,Civic,2025,Gasoline,Sedan,184,26500,55.67
+Kia,Sportage,2019,Gasoline,SUV,133,24645,38.03
+Toyota,Yaris,2019,Gasoline,Hatchback,73,20788,29.46
+Honda,CR-V,2020,Gasoline,SUV,205,36962,60
+Honda,CR-V,2023,Gasoline,SUV,172,40298,60
+Toyota,Corolla,2019,Gasoline,Sedan,143,20162,33.94
+Mercedes-Benz,C-Class,2021,Gasoline,Sedan,297,55505,60
+Ford,Explorer,2016,Gasoline,SUV,341,50076,60
+BMW,3 Series,2013,Gasoline,Sedan,299,62425,60
+Toyota,Corolla,2014,Gasoline,Sedan,116,20923,25.48
+Toyota,Camry,2021,Gasoline,Sedan,238,34547,60
+Honda,CR-V,2016,Gasoline,SUV,186,29513,37.12
+Honda,CR-V,2012,Gasoline,SUV,202,29063,32.01
+Nissan,Altima,2025,Gasoline,Sedan,145,31565,60
+Hyundai,Accent,2018,Gasoline,Sedan,117,17053,22.37
+Ford,Focus,2019,Gasoline,Hatchback,145,20880,33.47
+Honda,CR-V,2024,Gasoline,SUV,180,41936,60
+Kia,Rio,2017,Gasoline,Hatchback,90,15265,20.72
+Toyota,Camry,2016,Gasoline,Sedan,191,28443,37.61
+Ford,Focus,2018,Gasoline,Hatchback,149,25274,37.76
+Nissan,Altima,2012,Gasoline,Sedan,122,28033,30.36
+Hyundai,Elantra,2015,Gasoline,Sedan,134,25889,30.33
+Toyota,Corolla,2014,Gasoline,Sedan,108,23736,24.43
+Ford,Focus,2020,Gasoline,Hatchback,112,20390,34.32
+Hyundai,Elantra,2013,Gasoline,Sedan,154,21427,23.17
+Toyota,Camry,2024,Gasoline,Sedan,275,31174,60
+BMW,3 Series,2012,Gasoline,Sedan,258,45917,52.53
+Honda,Civic,2022,Gasoline,Sedan,196,24457,45.06
+Toyota,Yaris,2012,Gasoline,Hatchback,110,21901,20.39
+Toyota,Corolla,2013,Gasoline,Sedan,118,18237,20
+Honda,Civic,2023,Gasoline,Sedan,179,23816,43.32
+Mercedes-Benz,C-Class,2017,Gasoline,Sedan,248,64888,60
+Toyota,Yaris,2019,Gasoline,Hatchback,106,22913,35.57
+Honda,CR-V,2023,Gasoline,SUV,206,29672,57.04
+Toyota,Corolla,2024,Gasoline,Sedan,106,24652,47.97
+Mercedes-Benz,C-Class,2015,Gasoline,Sedan,379,55464,60
+Hyundai,Elantra,2019,Gasoline,Sedan,126,21698,35.07
+BMW,3 Series,2016,Gasoline,Sedan,364,47769,60
+Toyota,Yaris,2014,Gasoline,Hatchback,103,21977,27.25
+Honda,CR-V,2013,Gasoline,SUV,166,38020,42.51
+Toyota,Corolla,2015,Gasoline,Sedan,126,19506,23.26
+Toyota,Corolla,2012,Gasoline,Sedan,118,25623,30.21
+Hyundai,Accent,2012,Gasoline,Sedan,100,19237,20
+Ford,Focus,2020,Gasoline,Hatchback,127,23805,35.39
+Honda,Civic,2012,Gasoline,Sedan,144,28142,27.68
+Nissan,Altima,2015,Gasoline,Sedan,152,25895,34.51
+Kia,Rio,2019,Gasoline,Hatchback,108,18175,28.34
+BMW,3 Series,2022,Gasoline,Sedan,292,62529,60
+Toyota,Camry,2015,Gasoline,Sedan,229,33782,43.78
+Ford,Explorer,2016,Gasoline,SUV,307,54639,60
+Ford,Explorer,2025,Gasoline,SUV,300,44338,60
+Ford,Explorer,2018,Gasoline,SUV,270,38145,59.15
+Nissan,Altima,2019,Gasoline,Sedan,131,24673,39.25
+Mercedes-Benz,C-Class,2013,Gasoline,Sedan,203,49949,58.96
+Ford,Focus,2013,Gasoline,Hatchback,112,25103,23.67
+Toyota,Corolla,2012,Gasoline,Sedan,103,24919,25.27
+Hyundai,Accent,2022,Gasoline,Sedan,91,19798,36.02
+Ford,Explorer,2020,Gasoline,SUV,294,42449,60
+Toyota,Camry,2025,Gasoline,Sedan,158,34225,60
+Kia,Rio,2018,Gasoline,Hatchback,110,19293,24.74
+Kia,Sportage,2014,Gasoline,SUV,130,25631,30.41
+Hyundai,Elantra,2018,Gasoline,Sedan,161,22573,32.2
+Kia,Sportage,2017,Gasoline,SUV,224,30579,44.16
+Hyundai,Elantra,2021,Gasoline,Sedan,147,23762,40.64
+Hyundai,Accent,2023,Gasoline,Sedan,114,18373,34.61
+Toyota,Yaris,2020,Gasoline,Hatchback,101,15809,25.31
+Ford,Focus,2019,Gasoline,Hatchback,179,24857,37.56
+Hyundai,Elantra,2013,Gasoline,Sedan,134,22738,21.75
+Toyota,Yaris,2022,Gasoline,Hatchback,106,21620,40.18
+Nissan,Altima,2020,Gasoline,Sedan,143,27386,45.48
+Ford,Focus,2024,Gasoline,Hatchback,102,23510,44.79
+Hyundai,Accent,2017,Gasoline,Sedan,100,14352,20
+Kia,Rio,2014,Gasoline,Hatchback,94,16614,20
+Kia,Rio,2019,Gasoline,Hatchback,120,15644,20.97
+Hyundai,Accent,2016,Gasoline,Sedan,91,19710,25.33
+Ford,Focus,2022,Gasoline,Hatchback,164,24225,41.41
+Toyota,Camry,2017,Gasoline,Sedan,179,26713,37.21
+Nissan,Altima,2024,Gasoline,Sedan,172,29221,54.83
+Honda,CR-V,2014,Gasoline,SUV,190,39653,52.64
+Toyota,Camry,2012,Gasoline,Sedan,244,35562,39.34
+Kia,Sportage,2023,Gasoline,SUV,209,26603,48.61
+Honda,CR-V,2025,Gasoline,SUV,183,41182,60
+Mercedes-Benz,C-Class,2020,Gasoline,Sedan,392,56565,60
+Ford,Explorer,2013,Gasoline,SUV,251,37935,41.87
+Hyundai,Elantra,2023,Gasoline,Sedan,131,19166,33.45
+Ford,Explorer,2019,Gasoline,SUV,399,40302,60
+Kia,Rio,2019,Gasoline,Hatchback,115,16577,24.81
+Hyundai,Elantra,2024,Gasoline,Sedan,136,19208,37.36
+Toyota,Yaris,2024,Gasoline,Hatchback,108,21633,41.62
+Honda,Civic,2020,Gasoline,Sedan,169,28671,47.88
+Honda,Civic,2012,Gasoline,Sedan,122,32498,33.13
+Toyota,Camry,2022,Gasoline,Sedan,171,31282,55.58
+Ford,Focus,2019,Gasoline,Hatchback,125,21565,34.24
+Honda,Civic,2016,Gasoline,Sedan,187,23998,31.78
+Ford,Explorer,2017,Gasoline,SUV,209,55399,60
+Honda,CR-V,2016,Gasoline,SUV,205,32821,45.95
+Hyundai,Accent,2018,Gasoline,Sedan,93,18506,23.15
+Hyundai,Elantra,2015,Gasoline,Sedan,143,23542,29.79
+Hyundai,Accent,2015,Gasoline,Sedan,97,17246,20.87
+Ford,Focus,2020,Gasoline,Hatchback,149,23105,39.56
+Hyundai,Accent,2019,Gasoline,Sedan,110,18228,27.03
+Kia,Sportage,2012,Gasoline,SUV,210,24299,24.77
+Toyota,Corolla,2025,Gasoline,Sedan,123,18158,35.44
+Honda,CR-V,2022,Gasoline,SUV,168,39748,60
+Toyota,Camry,2020,Gasoline,Sedan,189,35754,60
+Nissan,Altima,2013,Gasoline,Sedan,131,33262,37.45
+Hyundai,Elantra,2023,Gasoline,Sedan,131,18614,35.22
+Hyundai,Elantra,2012,Gasoline,Sedan,146,21562,22.73
+Toyota,Camry,2014,Gasoline,Sedan,180,32315,39.72
+Ford,Focus,2022,Gasoline,Hatchback,151,25039,44.11
+Ford,Explorer,2013,Gasoline,SUV,364,41908,47.54
+Kia,Sportage,2013,Gasoline,SUV,171,28289,32.36
+Honda,Civic,2025,Gasoline,Sedan,155,25934,51.39
+Honda,Civic,2018,Gasoline,Sedan,177,30042,43.94
+Toyota,Corolla,2014,Gasoline,Sedan,128,24142,25.35
+Ford,Focus,2021,Gasoline,Hatchback,104,20161,33.72
+Ford,Explorer,2023,Gasoline,SUV,306,45857,60
+Toyota,Corolla,2015,Gasoline,Sedan,108,22943,29.38
+Kia,Rio,2024,Gasoline,Hatchback,107,19762,38.48
+Hyundai,Elantra,2024,Gasoline,Sedan,165,25677,51.94
+Honda,CR-V,2025,Gasoline,SUV,202,36426,60
+BMW,3 Series,2019,Gasoline,Sedan,263,49880,60
+BMW,3 Series,2015,Gasoline,Sedan,419,43895,59.66
+Ford,Focus,2024,Gasoline,Hatchback,144,22671,44.15
+Toyota,Camry,2018,Gasoline,Sedan,186,32502,50.45
+Hyundai,Accent,2023,Gasoline,Sedan,101,15388,29.58
+Ford,Focus,2022,Gasoline,Hatchback,180,22174,39.85
+Hyundai,Accent,2016,Gasoline,Sedan,115,20172,27.97
+Ford,Explorer,2023,Gasoline,SUV,201,49292,60
+Toyota,Yaris,2025,Gasoline,Hatchback,77,18361,37.79
+Kia,Rio,2022,Gasoline,Hatchback,92,17170,31.91
+Toyota,Camry,2017,Gasoline,Sedan,211,33917,49.91
+Mercedes-Benz,C-Class,2015,Gasoline,Sedan,255,66018,60
+Ford,Explorer,2017,Gasoline,SUV,313,40919,57.65
+Honda,Civic,2023,Gasoline,Sedan,151,31742,60
+Mercedes-Benz,C-Class,2020,Gasoline,Sedan,273,56682,60
+Honda,Civic,2018,Gasoline,Sedan,143,25784,35.15
+Hyundai,Elantra,2020,Gasoline,Sedan,123,22008,36.81
+Mercedes-Benz,C-Class,2023,Gasoline,Sedan,347,63641,60
+BMW,3 Series,2023,Gasoline,Sedan,320,61634,60
+Toyota,Corolla,2020,Gasoline,Sedan,140,20853,35.48
+Kia,Rio,2015,Gasoline,Hatchback,113,18700,22.12
+Kia,Sportage,2019,Gasoline,SUV,148,35333,55.46
+Toyota,Yaris,2024,Gasoline,Hatchback,79,22896,45.83
+Honda,Civic,2012,Gasoline,Sedan,196,25720,27.17
+Ford,Focus,2021,Gasoline,Hatchback,154,21795,36.63
+Mercedes-Benz,C-Class,2023,Gasoline,Sedan,314,62739,60
+Honda,Civic,2024,Gasoline,Sedan,145,23759,44.92
+Honda,Civic,2020,Gasoline,Sedan,184,32664,51.94
+Hyundai,Elantra,2015,Gasoline,Sedan,160,19116,24.69
+Nissan,Altima,2015,Gasoline,Sedan,146,29032,35.77

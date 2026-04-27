@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>RideEase Intelligent Search</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f9fafc;
+            text-align: center;
+            margin-top: 80px;
+        }
+        input {
+            width: 400px;
+            padding: 12px;
+            font-size: 16px;
+        }
+        button {
+            padding: 12px 18px;
+            font-size: 16px;
+            background-color: #0078D7;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        #results {
+            margin-top: 40px;
+            width: 70%;
+            margin-left: auto;
+            margin-right: auto;
+            text-align: left;
+        }
+        .car {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🚗 RideEase Intelligent Search</h1>
+    <p>Find cars by typing anything like “Toyota in Amman cheaper than 30”.</p>
+
+    <input id="query" type="text" placeholder="Search here...">
+    <button onclick="search()">Search</button>
+
+    <div id="results"></div>
+
+    <script>
+        async function search() {
+            const query = document.getElementById('query').value;
+            const res = await fetch(`/ai/search/?query=${encodeURIComponent(query)}`);
+            const data = await res.json();
+
+            const container = document.getElementById('results');
+            container.innerHTML = "";
+
+            if (data.count === 0) {
+                container.innerHTML = "<p>No results found.</p>";
+                return;
+            }
+
+            data.results.forEach(car => {
+                container.innerHTML += `
+                    <div class="car">
+                        <strong>${car.brand} ${car.model}</strong> - ${car.year}<br>
+                        💰 ${car.price_per_day} JOD/day<br>
+                        📍 ${car.location}
+                    </div>
+                `;
+            });
+        }
+    </script>
+</body>
+</html>
+

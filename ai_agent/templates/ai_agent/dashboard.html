@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RideEase — AI Dashboard</title>
+    <style>
+        body {
+            font-family: "Segoe UI", sans-serif;
+            background-color: #f5f7fa;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            text-align: center;
+            color: #1e1e2f;
+        }
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 20px;
+            padding: 30px;
+        }
+        .card {
+            background-color: #fff;
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.2s ease;
+        }
+        .card:hover { transform: translateY(-3px); }
+
+        button {
+            background-color: #0078ff;
+            border: none;
+            color: white;
+            padding: 10px 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 8px;
+        }
+        button:hover { background-color: #005fd1; }
+
+        .output-box {
+            background-color: #0f1626;
+            color: #00ffcc;
+            border-radius: 8px;
+            margin-top: 12px;
+            padding: 10px;
+            font-family: monospace;
+            font-size: 14px;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🚗 RideEase — AI Dashboard</h1>
+    <p style="text-align:center; color:#555;">شكل وكلاء الذكاء الاصطناعي من واجهة واحدة 💡</p>
+
+    <div class="container">
+        <!-- 🔍 Intelligent Search -->
+        <div class="card">
+            <div class="header"><h3>🔍 Intelligent Search</h3></div>
+            <input type="text" id="searchQuery" placeholder="e.g. Toyota in Amman under 40" style="width:100%;padding:8px;border-radius:6px;">
+            <button onclick="runSearch()">Run Search</button>
+            <div id="search-output" class="output-box">Waiting...</div>
+        </div>
+
+        <!-- 🚗 Car Recommendation -->
+        <div class="card">
+            <div class="header"><h3>🚗 Car Recommendation</h3></div>
+            <input type="number" id="carID" placeholder="Car ID e.g. 1" style="width:100%;padding:8px;border-radius:6px;">
+            <button onclick="runRecommendation()">Run Recommendation</button>
+            <div id="recommend-output" class="output-box">Waiting...</div>
+        </div>
+
+        <!-- 📈 Predictive Demand -->
+        <div class="card">
+            <div class="header"><h3>📈 Predictive Demand</h3></div>
+            <button onclick="runDemandPrediction()">Run Demand</button>
+            <div id="demand-output" class="output-box">Waiting...</div>
+        </div>
+
+        <!-- ⚠️ Fraud Detection -->
+        <div class="card">
+            <div class="header"><h3>⚠️ Fraud Detection</h3></div>
+            <button style="background-color:#ffc107;color:black;" onclick="runFraudCheck()">Run Fraud Check</button>
+            <div id="fraud-output" class="output-box">Waiting...</div>
+        </div>
+
+        <!-- 💬 Complaint Analyzer -->
+        <div class="card">
+            <div class="header"><h3>💬 Complaint Analyzer</h3></div>
+            <textarea id="complaintText" placeholder="The car was late and too expensive..." style="width:100%;height:60px;padding:8px;border-radius:6px;"></textarea>
+            <button onclick="analyzeComplaint()">Analyze</button>
+            <div id="complaint-output" class="output-box">Waiting...</div>
+        </div>
+
+        <!-- 📊 Auto Report -->
+        <div class="card">
+            <div class="header"><h3>📊 Auto Report</h3></div>
+            <button style="background-color:#0b8c56;" onclick="generateReport()">Generate</button>
+            <div id="report-output" class="output-box">Waiting...</div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        async function runSearch() {
+            const query = document.getElementById("searchQuery").value;
+            const output = document.getElementById("search-output");
+            output.innerHTML = "⏳ Searching...";
+            try {
+                const res = await fetch("/ai/search/", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ query })
+                });
+                const data = await res.json();
+                output.innerHTML = JSON.stringify(data, null, 2);
+            } catch (e) { output.innerHTML = "❌ " + e.message; }
+        }
+
+        async function runRecommendation() {
+            const id = document.getElementById("carID").value || 1;
+            const output = document.getElementById("recommend-output");
+            output.innerHTML = "⏳ Loading...";
+            try {
+                const res = await fetch(`/ai/recommend/${id}/`);
+                const data = await res.json();
+                output.innerHTML = JSON.stringify(data, null, 2);
+            } catch (e) { output.innerHTML = "❌ " + e.message; }
+        }
+
+        async function runDemandPrediction() {
+            const output = document.querySelector("#demand-output");
+            output.innerHTML = "⏳ Running prediction...";
+            try {
+                const response = await fetch("/ai/demand/predict/?price=60000&fuel_type_index=2");
+                const data = await response.json();
+                if (data.results) {
+                    const sample = data.results.slice(0, 5).map(
+                        car => `${car.brand} — ${car.price_per_day}$ (${car.predicted_demand_level})`
+                    ).join("<br>");
+                    output.innerHTML = `✅ <b>${data.status}</b><br><b>Top Results:</b><br>${sample}`;
+                } else {
+                    output.innerHTML = "⚠️ " + (data.error || "No prediction results");
+                }
+            } catch (err) {
+                output.innerHTML = "❌ Error: " + err.message;
+            }
+        }
+
+        async function runFraudCheck() {
+            const output = document.getElementById("fraud-output");
+            output.innerHTML = "⏳ Checking fraud...";
+            try {
+                const res = await fetch("/ai/fraud/check/");
+                const data = await res.json();
+                output.innerHTML = JSON.stringify(data, null, 2);
+            } catch (e) { output.innerHTML = "❌ " + e.message; }
+        }
+
+        async function analyzeComplaint() {
+            const text = document.getElementById("complaintText").value;
+            const output = document.getElementById("complaint-output");
+            output.innerHTML = "⏳ Analyzing...";
+            try {
+                const res = await fetch("/ai/complaint/analyze/", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ complaint: text })
+                });
+                const data = await res.json();
+                output.innerHTML = `🧠 Sentiment: <b>${data.sentiment}</b><br>${data.analysis}`;
+            } catch (e) { output.innerHTML = "❌ " + e.message; }
+        }
+
+        async function generateReport() {
+            const output = document.getElementById("report-output");
+            output.innerHTML = "⏳ Generating report...";
+            try {
+                const res = await fetch("/ai/report/");
+                const data = await res.json();
+                output.innerHTML = JSON.stringify(data, null, 2);
+            } catch (e) { output.innerHTML = "❌ " + e.message; }
+        }
+    </script>
+</body>
+</html>

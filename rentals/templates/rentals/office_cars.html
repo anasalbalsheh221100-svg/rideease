@@ -1,0 +1,129 @@
+{% extends 'rentals/base.html' %}
+{% load static %}
+{% block title %}Cars from {{ office.name }}{% endblock %}
+
+{% block content %}
+<h2 class="mb-4">Cars from {{ office.name }}</h2>
+
+<!-- ✅ زر التقييم يظهر فقط للزبائن -->
+{% if user.is_authenticated and user.profile.user_type == 'customer' %}
+  <style>
+    .star-rating {
+      direction: rtl;
+      display: inline-flex;
+      font-size: 1.8rem;
+      unicode-bidi: bidi-override;
+      margin-left: 1rem;
+    }
+    .star-rating input {
+      display: none;
+    }
+    .star-rating label {
+      color: #ccc;
+      cursor: pointer;
+      transition: color 0.2s;
+    }
+    .star-rating input:checked ~ label,
+    .star-rating label:hover,
+    .star-rating label:hover ~ label {
+      color: gold;
+    }
+    .rate-box {
+      padding: 0.5rem 1.2rem;
+      border-radius: 6px;
+      background-color: #212529;
+      color: #fff;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+    .rate-box.rated {
+      background-color: green !important;
+      transform: scale(1.05);
+    }
+  </style>
+
+  <div class="d-flex align-items-center gap-2 mb-4">
+    <div class="star-rating">
+      <input type="radio" name="rating" id="star5" value="5"><label for="star5">&#9733;</label>
+      <input type="radio" name="rating" id="star4" value="4"><label for="star4">&#9733;</label>
+      <input type="radio" name="rating" id="star3" value="3"><label for="star3">&#9733;</label>
+      <input type="radio" name="rating" id="star2" value="2"><label for="star2">&#9733;</label>
+      <input type="radio" name="rating" id="star1" value="1"><label for="star1">&#9733;</label>
+    </div>
+    <div id="rateBtn" class="rate-box" data-office-id="{{ office.id }}">⭐ Rate</div>
+  </div>
+
+{% elif not user.is_authenticated %}
+  <p class="text-muted">🔒 <a href="{% url 'login' %}">Log in</a> to rate this office.</p>
+{% endif %}
+
+<!-- ✅ فلتر السيارات -->
+<form method="get" class="mb-5 bg-light p-4 rounded shadow-sm">
+  <!-- باقي عناصر الفلتر حسب ما عندك -->
+</form>
+
+<!-- ✅ عرض السيارات -->
+<div class="row">
+  {% for car in cars %}
+    <div class="col-md-4 mb-4">
+      <div class="card shadow-sm">
+        <img src="{{ car.image.url }}" class="card-img-top" alt="{{ car.brand }}">
+        <div class="card-body">
+          <h5 class="card-title">{{ car.brand }} {{ car.model }}</h5>
+          <p class="card-text">{{ car.year }} • {{ car.transmission_type }} • {{ car.fuel_type }}</p>
+          <p class="fw-bold">{{ car.price_per_day }} JD/day</p>
+          <a href="{% url 'car_detail' car.id %}" class="btn btn-primary">View Details</a>
+        </div>
+      </div>
+    </div>
+  {% endfor %}
+</div>
+
+<!-- ✅ JavaScript لتقييم المكتب -->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const rateBtn = document.getElementById("rateBtn");
+    if (rateBtn) {
+        rateBtn.addEventListener("click", () => {
+            const selected = document.querySelector('input[name="rating"]:checked');
+            const officeId = rateBtn.getAttribute('data-office-id');
+
+            if (!selected) {
+                alert("⚠️ Please select a star rating first.");
+                return;
+            }
+
+            const csrftoken = document.cookie.split('; ')
+                .find(row => row.startsWith('csrftoken='))
+                ?.split('=')[1];
+
+            fetch(`/office/${officeId}/rate/ajax/`, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/x-www-form-urlencoded',
+                    'X-CSRFToken': csrftoken,
+                    'X-Requested-With': 'XMLHttpRequest'
+                },
+                body: `rating=${selected.value}&comment=Quick rating`
+            })
+            .then(res => res.json())
+            .then(data => {
+                if (data.message) {
+                    alert("✅ Rating submitted successfully!");
+                    rateBtn.classList.add("rated");
+                    rateBtn.textContent = `✔ ${selected.value} Star${selected.value !== "1" ? "s" : ""}`;
+                } else {
+                    alert("❌ Rating failed: " + JSON.stringify(data.errors || data.error));
+                }
+            })
+            .catch(err => {
+                alert("❌ Request failed. Check the console.");
+                console.error("Fetch error:", err);
+            });
+        });
+    }
+});
+</script>
+
+{% endblock %}

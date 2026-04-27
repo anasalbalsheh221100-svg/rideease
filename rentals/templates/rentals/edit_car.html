@@ -1,0 +1,23 @@
+{% extends 'rentals/base.html' %}
+
+{% block title %}Edit Car{% endblock %}
+
+{% block content %}
+<h2>Edit Car - {{ car.brand }} {{ car.model }}</h2>
+
+<form method="post">
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <div class="form-check mb-3">
+        {{ form.is_available }}
+        <label class="form-check-label" for="id_is_available">
+            Available
+        </label>
+    </div>
+
+    <button type="submit" class="btn btn-success">Save Changes</button>
+    <a href="{% url 'owner_dashboard' %}" class="btn btn-secondary">Cancel</a>
+</form>
+{% endblock %}

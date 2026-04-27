@@ -1,0 +1,75 @@
+{% extends 'rentals/base.html' %}
+{% load static %}
+{% load form_tags %}
+
+{% block title %}Book {{ car.brand }} {{ car.model }}{% endblock %}
+
+{% block content %}
+<div class="card shadow p-4">
+  <h2 class="fw-bold mb-4">🚗 Book {{ car.brand }} {{ car.model }}</h2>
+
+  <!-- ✅ Show messages if any -->
+  {% if messages %}
+    {% for message in messages %}
+      <div class="alert alert-{{ message.tags }} fw-bold">
+        {{ message }}
+      </div>
+    {% endfor %}
+  {% endif %}
+
+  <form method="post" class="row g-3">
+    {% csrf_token %}
+
+    <div class="col-md-6">
+      <label>Customer name:</label>
+      {{ form.customer_name|add_class:"form-control" }}
+    </div>
+
+    <div class="col-md-6">
+      <label>Customer email:</label>
+      {{ form.customer_email|add_class:"form-control" }}
+    </div>
+
+    <div class="col-md-6">
+      <label>Customer phone:</label>
+      {{ form.customer_phone|add_class:"form-control" }}
+    </div>
+
+    <div class="col-md-6">
+      <label>Start date:</label>
+      {{ form.start_date|add_class:"form-control" }}
+    </div>
+
+    <div class="col-md-6">
+      <label>End date:</label>
+      {{ form.end_date|add_class:"form-control" }}
+    </div>
+
+    {% if preview %}
+    <div class="col-12">
+      <div class="alert alert-info mt-3">
+        <p><strong>🗓️ Number of Days:</strong> {{ num_days }}</p>
+        <p><strong>💵 Daily Rate:</strong> {{ daily_rate }} JD</p>
+        <p><strong>💰 Total Cost:</strong> <strong>{{ total_cost }} JD</strong></p>
+      </div>
+    </div>
+    {% endif %}
+
+    <div class="col-12 d-flex gap-3 mt-3">
+      {% if preview %}
+        <button type="submit" name="confirm" class="btn btn-success">
+          ✅ Confirm Booking
+        </button>
+        <a href="{% url 'car_list' %}" class="btn btn-secondary">Cancel</a>
+      {% else %}
+        <button type="submit" name="preview" class="btn btn-primary">
+          📄 Preview Invoice
+        </button>
+        <a href="{% url 'car_detail' car.id %}" class="btn btn-link">
+          🔙 Back to car
+        </a>
+      {% endif %}
+    </div>
+  </form>
+</div>
+{% endblock %}

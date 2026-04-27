@@ -1,0 +1,180 @@
+{% extends 'rentals/base.html' %}
+{% load static %}
+{% csrf_token %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'css/custom.css' %}">
+
+<style>
+  .star-rating {
+    direction: rtl;
+    display: inline-flex;
+    font-size: 1.8rem;
+    unicode-bidi: bidi-override;
+    margin-left: 1rem;
+  }
+  .star-rating input {
+    display: none;
+  }
+  .star-rating label {
+    color: #ccc;
+    cursor: pointer;
+    transition: color 0.2s;
+  }
+  .star-rating input:checked ~ label,
+  .star-rating label:hover,
+  .star-rating label:hover ~ label {
+    color: gold;
+  }
+  .rate-box {
+    padding: 0.5rem 1.2rem;
+    border-radius: 6px;
+    background-color: #212529;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+  }
+  .rate-box.rated {
+    background-color: green !important;
+    transform: scale(1.05);
+  }
+</style>
+
+<div class="container-fluid">
+  {% if office %}
+    <div class="d-flex align-items-center justify-content-between px-4 mt-3 mb-4">
+      <div>
+        <h2 class="mb-0">Cars from {{ office.name }}</h2>
+        <small class="text-muted">Location: {{ office.location }}</small>
+      </div>
+
+      {% if user.is_authenticated and user.profile.user_type == 'customer' %}
+      <div class="d-flex align-items-center gap-2">
+          <div class="star-rating">
+              <input type="radio" name="rating" id="star5" value="5"><label for="star5">&#9733;</label>
+              <input type="radio" name="rating" id="star4" value="4"><label for="star4">&#9733;</label>
+              <input type="radio" name="rating" id="star3" value="3"><label for="star3">&#9733;</label>
+              <input type="radio" name="rating" id="star2" value="2"><label for="star2">&#9733;</label>
+              <input type="radio" name="rating" id="star1" value="1"><label for="star1">&#9733;</label>
+          </div>
+          <div id="rateBtn" class="rate-box" data-office-id="{{ office.id }}">Rate</div>
+      </div>
+      {% endif %}
+    </div>
+  {% else %}
+    <h2 class="px-4 mt-3 mb-4">All Available Cars</h2>
+  {% endif %}
+
+  <div class="row">
+    <div class="col-md-3 px-4">
+      <form method="get" class="filter-panel">
+        <h5 class="mb-3">Filter by</h5>
+        {{ filter.form.as_p }}
+        <button type="submit" class="btn btn-dark w-100 mt-2">Search</button>
+      </form>
+    </div>
+
+    <div class="col-md-9">
+      <div class="row">
+        {% for car in cars %}
+        <div class="col-md-12 mb-4">
+          <div class="card shadow-sm rounded-4 custom-car-card p-3">
+            <div class="row g-0">
+              <div class="col-md-4">
+                {% if car.image %}
+                  <img src="{{ car.image.url }}" class="img-fluid rounded" alt="{{ car.brand }}">
+                {% else %}
+                  <img src="{% static 'images/logo-carbar.png' %}" alt="Car Logo" style="max-height: 80px;">
+                {% endif %}
+              </div>
+              <div class="col-md-8">
+                <h5 class="fw-bold">{{ car.brand }} {{ car.model }}</h5>
+                <p class="text-muted">Medium</p>
+                <div class="d-flex flex-wrap gap-3 mb-2">
+                  <span>👤 {{ car.number_of_seats }}</span>
+                  <span>🛞 {{ car.body_type }}</span>
+                  <span>⚙️ {{ car.transmission_type|slice:":1"|upper }}</span>
+                  <span>⛽ {{ car.fuel_type|slice:":1"|upper }}</span>
+                </div>
+                <div class="mb-2">
+                  <small>🚗 Unlimited mileage</small> |
+                  <small>❄️ Air Conditioning</small>
+                </div>
+                <div class="mb-2 text-success small">
+                  ✅ Free cancellation • Online check-in • Pay at pick-up
+                </div>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="fw-bold fs-5">{{ car.price_per_day }} JD</span>
+                  <a href="{% url 'car_detail' car.id %}" class="btn btn-dark rounded-pill">View Details</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        {% empty %}
+        <p class="text-center">No cars match your filter.</p>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const rateBtn = document.getElementById("rateBtn");
+    if (!rateBtn) return;
+
+    rateBtn.addEventListener("click", () => {
+        const selected = document.querySelector('input[name="rating"]:checked');
+        const officeId = rateBtn.getAttribute('data-office-id');
+
+        if (!selected) {
+            alert('Please select a rating first!');
+            return;
+        }
+
+        const csrftoken = getCookie('csrftoken');
+
+        fetch(`/office/${officeId}/rate/ajax/`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/x-www-form-urlencoded',
+                'X-CSRFToken': csrftoken,
+                'X-Requested-With': 'XMLHttpRequest'
+            },
+            body: `rating=${selected.value}&comment=`
+        })
+        .then(response => response.json())
+        .then(data => {
+            if (data.message) {
+                rateBtn.classList.add("rated");
+                rateBtn.textContent = `✔ ${selected.value} Stars`;
+                alert("✅ Rating submitted successfully!");
+            } else {
+                alert("❌ Rating failed: " + JSON.stringify(data.errors || data.error));
+            }
+        })
+        .catch(error => {
+            console.error('Error:', error);
+            alert('An error occurred while submitting your rating.');
+        });
+    });
+
+    function getCookie(name) {
+        let cookieValue = null;
+        if (document.cookie && document.cookie !== '') {
+            const cookies = document.cookie.split(';');
+            for (let cookie of cookies) {
+                cookie = cookie.trim();
+                if (cookie.startsWith(name + '=')) {
+                    cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+                    break;
+                }
+            }
+        }
+        return cookieValue;
+    }
+});
+</script>
+{% endblock %}

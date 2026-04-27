@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Predict Daily Rental Price</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f6f8fa;
+            margin: 0;
+            padding: 0;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 40px;
+            color: #222;
+        }
+
+        form {
+            background: #fff;
+            width: 420px;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            padding: 10px;
+            width: 100%;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        .result, .error {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .result {
+            color: green;
+        }
+
+        .error {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h2>🚗 Predict Daily Rental Price</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+        <label>Car Make:</label>
+        <input type="text" name="make" placeholder="e.g., Toyota, Tesla, Hyundai" required>
+
+        <label>Model:</label>
+        <input type="text" name="model_name" placeholder="e.g., Corolla, Model 3, Ioniq 5" required>
+
+        <label>Year:</label>
+        <input type="number" name="year" min="2000" max="2025" placeholder="e.g., 2021" required>
+
+        <label>Fuel Type:</label>
+        <select name="fuel" required>
+            <option value="Gasoline">Gasoline</option>
+            <option value="Hybrid">Hybrid</option>
+            <option value="Electric">Electric</option>
+        </select>
+
+        <label>Vehicle Type:</label>
+        <select name="vehicle_type" required>
+            <option value="Sedan">Sedan</option>
+            <option value="SUV">SUV</option>
+            <option value="Hatchback">Hatchback</option>
+        </select>
+
+        <label>Engine Horsepower:</label>
+        <input type="number" name="engine_hp" min="50" max="700" placeholder="e.g., 150" required>
+
+        <label>MSRP (USD):</label>
+        <input type="number" name="msrp" min="5000" max="150000" placeholder="e.g., 25000" required>
+
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if predicted_price %}
+    <div class="result">
+        💰 Predicted Daily Rental Price: <b>{{ predicted_price|floatformat:2 }}</b> JOD
+    </div>
+    <script>
+        alert("💰 Predicted Daily Rental Price: {{ predicted_price|floatformat:2 }} JOD");
+    </script>
+    {% endif %}
+
+    {% if error_message %}
+    <div class="error">
+        ⚠️ {{ error_message }}
+    </div>
+    <script>
+        alert("⚠️ {{ error_message }}");
+    </script>
+    {% endif %}
+</body>
+</html>

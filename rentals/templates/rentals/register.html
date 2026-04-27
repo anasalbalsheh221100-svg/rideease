@@ -1,0 +1,174 @@
+{% extends 'rentals/base.html' %}
+{% load static %}
+{% load widget_tweaks %}
+
+{% block content %}
+<style>
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #e4dfd4;
+  }
+
+  .register-container {
+    display: flex;
+    height: 100vh;
+  }
+
+  .left-side {
+    flex: 1;
+    background-image: url("{% static 'images/bg-pattern.png' %}");
+    background-size: cover;
+    background-position: center;
+  }
+
+  .right-side {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e4dfd4;
+  }
+
+  .form-box {
+    padding: 40px;
+    width: 100%;
+    max-width: 480px;
+  }
+
+  .logo {
+    display: block;
+    margin: 0 auto 20px;
+    width: 120px;
+  }
+
+  .form-box h2 {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 30px;
+  }
+
+  .row {
+    display: flex;
+    gap: 12px;
+  }
+
+  .row .form-group {
+    flex: 1;
+  }
+
+  .form-label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+
+  .form-control {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 20px;
+    background-color: #f2f2f2;
+    border: none;
+    margin-bottom: 16px;
+  }
+
+  .btn-submit {
+    width: 100%;
+    padding: 12px;
+    border-radius: 30px;
+    background-color: #222;
+    color: white;
+    font-weight: bold;
+    border: none;
+    font-size: 16px;
+    margin-top: 10px;
+  }
+
+  .alert {
+    border-radius: 12px;
+    padding: 10px 14px;
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+</style>
+
+<div class="register-container">
+  <div class="left-side"></div>
+  <div class="right-side">
+    <div class="form-box">
+      <img src="{% static 'images/logo-carbar.png' %}" class="logo" alt="Logo" />
+      <h2>Create an Account</h2>
+
+      <form method="post">
+        {% csrf_token %}
+
+        {% if form.non_field_errors %}
+          <div class="alert alert-danger">
+            {{ form.non_field_errors }}
+          </div>
+        {% endif %}
+
+        {% for field in form %}
+          {% if field.errors %}
+            <div class="alert alert-danger">
+              <strong>{{ field.label }}:</strong> {{ field.errors|striptags }}
+            </div>
+          {% endif %}
+        {% endfor %}
+
+
+        <div class="row">
+          <div class="form-group">
+            <label class="form-label">{{ form.first_name.label }}</label>
+            {{ form.first_name|add_class:"form-control" }}
+          </div>
+          <div class="form-group">
+            <label class="form-label">{{ form.last_name.label }}</label>
+            {{ form.last_name|add_class:"form-control" }}
+          </div>
+        </div>
+
+        <label class="form-label">{{ form.email.label }}</label>
+        {{ form.email|add_class:"form-control" }}
+
+        <label class="form-label">{{ form.password1.label }}</label>
+        {{ form.password1|add_class:"form-control" }}
+
+        <label class="form-label">{{ form.password2.label }}</label>
+        {{ form.password2|add_class:"form-control" }}
+
+        <label class="form-label">{{ form.user_type.label }}</label>
+        {{ form.user_type|add_class:"form-control" }}
+
+        <div id="officeFields" style="display:none;">
+          <label class="form-label">{{ form.office_name.label }}</label>
+          {{ form.office_name|add_class:"form-control" }}
+
+          <label class="form-label">{{ form.office_location.label }}</label>
+          {{ form.office_location|add_class:"form-control" }}
+        </div>
+
+        <button type="submit" class="btn-submit">Register</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script>
+  const userType = document.getElementById("id_user_type");
+  const officeFields = document.getElementById("officeFields");
+
+  function toggleOfficeFields() {
+    if (userType && userType.value === "owner") {
+      officeFields.style.display = "block";
+    } else {
+      officeFields.style.display = "none";
+    }
+  }
+
+  if (userType) {
+    userType.addEventListener("change", toggleOfficeFields);
+    window.addEventListener("load", toggleOfficeFields);
+  }
+</script>
+{% endblock %}

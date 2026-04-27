@@ -1,0 +1,143 @@
+{% extends 'rentals/base.html' %}
+{% csrf_token %}
+{% load static %}
+
+{% block content %}
+
+
+
+<style>
+  body {
+    background-color: #3f3c34 !important;
+  }
+</style>
+
+<!-- Hero Section -->
+<a href="{% url 'partner_signup' %}" class="ms-2 px-2 py-1 rounded bg-dark text-white fw-bold" style="font-size: 0.9rem; text-decoration: none;">
+  Corporate
+</a>
+
+<div class="hero-section position-relative text-center text-white py-5" style="background-image: url('{% static 'images/car.png' %}'); background-size: cover; background-position: center; min-height: 650px;">
+  <div class="overlay" style="background-color: rgba(0, 0, 0, 0.4); position: absolute; top: 0; left: 0; right: 0; bottom: 0;"></div>
+  <div class="container position-relative" style="z-index: 2;">
+    <h1 class="fw-bold display-5">Better <span class="text-warning">deals</span> Better <span class="text-warning">Wheals.</span></h1>
+    <p class="lead mt-2 mb-4">Just three steps to your next ride.</p>
+
+    <!-- Search Form -->
+    <form id="searchForm" class="d-flex justify-content-center align-items-center gap-2 flex-wrap mt-3">
+      <input id="searchInput" type="text" class="form-control rounded-pill px-4 py-2" style="max-width: 300px;" placeholder="Search for office">
+      <button type="submit" class="btn btn-dark rounded-pill px-4 py-2 fw-bold">Search</button>
+    </form>
+  </div>
+</div>
+
+<!-- Feature Cards Section -->
+<div class="container my-5">
+  <div class="row justify-content-center text-center">
+    <div class="col-md-4 mb-4">
+      <div class="p-4 rounded-4 shadow-sm" style="background-color: #e8e1d8;">
+        <h5 class="fw-bold"><i class="bi bi-currency-dollar"></i> Affordable prices</h5>
+        <p>We offer competitive and transparent pricing with no hidden fees. Find the best deals on a wide range of vehicles, from economy cars to luxury SUVs, ensuring you get great value for your money on every rental.</p>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="p-4 rounded-4 shadow-sm" style="background-color: #e8e1d8;">
+        <h5 class="fw-bold"><i class="bi bi-check2-circle"></i> Minimum of bureaucracy</h5>
+        <p>Experience a hassle-free rental process with streamlined paperwork and quick pick-up/drop-off procedures. Our aim is to get you on the road faster, with less waiting and less red tape.</p>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="p-4 rounded-4 shadow-sm border border-primary" style="background-color: #e8e1d8;">
+        <h5 class="fw-bold"><i class="bi bi-shield-check"></i> Full insurance</h5>
+        <p>Drive with confidence knowing your rental includes comprehensive insurance coverage. Our full insurance options protect you against potential damages, theft, and third-party liabilities, providing complete security throughout your journey.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Pick Your Car Anywhere Section -->
+<div class="container my-5">
+  <div class="row align-items-center">
+    <div class="col-md-6 mb-4 mb-md-0">
+      <img src="{% static 'images/ca.png' %}" alt="Car image" class="img-fluid rounded-4 shadow">
+    </div>
+    <div class="col-md-6 text-white">
+      <h2 class="fw-bold mb-3">Pick your car anywhere anytime</h2>
+      <p>Use Rosso as the accent/highlight color, Nero and Bianco for core contrast and typography, and Sabbia as a grounding neutral.</p>
+      <p>Use Rosso as the accent/highlight color, Nero and Bianco for core contrast and typography, and Sabbia as a grounding neutral.</p>
+      <p>Use Rosso as the accent/highlight color.</p>
+    </div>
+  </div>
+</div>
+<!-- Single Big Quote Box -->
+<div class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-md-8">
+      <div class="p-4 rounded-4 shadow-sm border border-primary text-center" style="background-color: #dcd6ca;">
+        <h5 class="fw-bold text-dark mb-3">mohamed ahmed</h5>
+        <p class="text-dark">“Best rental experience”</p>
+        <div class="d-flex justify-content-center mt-3">
+          <span style="width: 20px; height: 4px; background-color: #333; border-radius: 2px; margin: 0 2px;"></span>
+          <span style="width: 20px; height: 4px; background-color: #ccc; border-radius: 2px; margin: 0 2px;"></span>
+          <span style="width: 20px; height: 4px; background-color: #ccc; border-radius: 2px; margin: 0 2px;"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Offices Section -->
+<div class="container py-5">
+  <h2 class="mb-4 fw-bold text-black">Available Offices</h2>
+  <div class="row" id="officeList">
+    {% for office in offices %}
+    <div class="col-md-4 office-card mb-4">
+      <div class="card shadow-sm border-0 rounded-4 p-3 h-100" style="background-color: #dcd6ca;">
+        <div class="card-body">
+          <h5 class="fw-bold office-name text-dark">{{ office.name }}</h5>
+          <p class="mb-1 text-dark"><strong>Location:</strong> {{ office.location }}</p>
+          <small class="text-dark d-block mb-1 avg-rating">{{ office.average_rating|floatformat:1 }} / 5.0 rating</small>
+          <div class="text-warning fs-5 mb-2">
+            {% with rating=office.average_rating %}
+              {% for i in "12345" %}
+                {% if rating >= forloop.counter %}
+                  ★
+                {% elif rating >= forloop.counter0|add:"0.5" %}
+                  ⯪
+                {% else %}
+                  ☆
+                {% endif %}
+              {% endfor %}
+            {% endwith %}
+          </div>
+          <a href="{% url 'office_cars' office.id %}" class="btn btn-outline-dark rounded-pill w-100">View Cars</a>
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+<!-- JavaScript for Filtering -->
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const searchInput = document.getElementById("searchInput");
+    const officeCards = document.querySelectorAll(".office-card");
+
+    document.getElementById("searchForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const query = searchInput.value.toLowerCase();
+
+      officeCards.forEach(card => {
+        const name = card.querySelector(".office-name").textContent.toLowerCase();
+        card.style.display = name.includes(query) ? "block" : "none";
+      });
+
+      const officeList = document.getElementById("officeList");
+      if (officeList) {
+        officeList.scrollIntoView({ behavior: "smooth" });
+      }
+    });
+  });
+</script>
+
+{% endblock %}
